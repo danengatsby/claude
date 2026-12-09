@@ -95,7 +95,22 @@ function readJson(req) {
   });
 }
 
-const manualEnrollment = require('./manual-access.js')({stripe, nameOf, readJson, send, tooMany, secret:SECRET, checkout, cleanName, EMAIL, SID});
+async function recordCoursePayment(ip) {
+  if (!ANALYTICS_SECRET || ANALYTICS_SECRET.length < 48) return;
+  try {
+    const response = await fetch('http://127.0.0.1:8091/internal/claude-analytics/payment', {
+      method:'POST',
+      headers:{ 'content-type':'application/json', 'x-analytics-secret':ANALYTICS_SECRET },
+      body:JSON.stringify({ ip }),
+      signal:AbortSignal.timeout(3000),
+    });
+    if (!response.ok) console.error('course payment analytics unavailable:', response.status);
+  } catch (error) {
+    console.error('course payment analytics unavailable:', error.message);
+  }
+}
+
+const manualEnrollment = require('./manual-access.js')({stripe, nameOf, readJson, send, tooMany, secret:SECRET, checkout, cleanName, EMAIL, SID, recordCoursePayment});
 
 function relevantManualCheckout(session) {
   if (session?.metadata?.produs === MANUAL_PRODUCT) return true;
