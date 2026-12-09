@@ -9,7 +9,7 @@ const BUNDLE = 'Înscriere comună · Agent AI și Manualul Claude AI';
 const COOKIE = '__Secure-inscriereManualAI';
 const LIFETIME = 90 * 86400;
 
-module.exports = function manualEnrollment({stripe, nameOf, readJson, send, tooMany, secret, checkout, cleanName, EMAIL, SID}) {
+module.exports = function manualEnrollment({stripe, nameOf, readJson, send, tooMany, secret, checkout, cleanName, EMAIL, SID, recordCoursePayment = async () => {}}) {
   const sign = body => crypto.createHmac('sha256', secret).update('inscriere:' + PRODUCT + ':v2:' + body).digest('base64url');
 
   function session(req) {
@@ -77,6 +77,7 @@ module.exports = function manualEnrollment({stripe, nameOf, readJson, send, tooM
       try{s=await stripe('GET','/v1/checkout/sessions/'+b.sid+'?expand[]=payment_intent.latest_charge');}
       catch(e){if(e.status===404){send(res,404,{});return;}throw e;}
       if(!grantsManual(s)){send(res,402,{activ:false});return;}
+      void recordCoursePayment(ip);
       grant(res,s,course.pathname);return;
     }
     const email=typeof b.email==='string'?b.email.trim():'';
