@@ -1,0 +1,388 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:02.751
+Bun venit în Manualul Claude AI.
+
+00:00:03.091 --> 00:00:07.874
+Acesta este turul aplicației create după
+cartea lui Dan Enache.
+
+00:00:08.214 --> 00:00:13.481
+Pornim de la prima vizită și ajungem până
+la diploma și portofoliul pe care le poți
+
+00:00:13.481 --> 00:00:13.810
+păstra.
+
+00:00:14.480 --> 00:00:18.091
+La prima deschidere ești pe pagina Începe
+de aici.
+
+00:00:18.431 --> 00:00:20.614
+Sus ai traseul cursului.
+
+00:00:20.954 --> 00:00:26.016
+Din fiecare stație poți deschide ghidul,
+unul dintre cele șapte module,
+
+00:00:26.356 --> 00:00:27.981
+testul sau diploma.
+
+00:00:28.651 --> 00:00:33.550
+În dreapta vezi progresul, modulele
+terminate și rezultatul la test.
+
+00:00:33.890 --> 00:00:39.179
+Butonul din bara de sub traseu îți indică
+de unde să începi sau ce urmează când
+
+00:00:39.179 --> 00:00:39.510
+revii.
+
+00:00:40.180 --> 00:00:44.022
+Pe pagina de start, lista modulelor îți
+arată titlul,
+
+00:00:44.362 --> 00:00:47.044
+lecțiile și atelierul fiecăruia.
+
+00:00:47.384 --> 00:00:48.522
+Mai jos,
+
+00:00:48.862 --> 00:00:53.929
+Primele zece minute cu Claude te ajută să
+îți pregătești contul și prima
+
+00:00:53.929 --> 00:00:54.319
+conversație.
+
+00:00:54.989 --> 00:00:58.007
+Alege planul Claude pe care îl folosești.
+
+00:00:58.347 --> 00:01:03.026
+Harta de dedesubt îți arată unde găsești
+comenzile din interfața Claude.
+
+00:01:03.366 --> 00:01:05.967
+Poți consulta harta și din module.
+
+00:01:06.637 --> 00:01:10.561
+În secțiunea Rolul tău poți alege domeniul
+în care lucrezi.
+
+00:01:10.901 --> 00:01:15.824
+Aplicația folosește alegerea ca să îți
+recomande instrumente din catalog.
+
+00:01:16.494 --> 00:01:21.265
+În Planul tău de lucru stabilești data,
+ora și zilele disponibile.
+
+00:01:21.605 --> 00:01:25.622
+Vezi sesiunile în ordine și le poți adăuga
+în calendar,
+
+00:01:25.962 --> 00:01:28.702
+cu un memento și cu legătura spre modul.
+
+00:01:29.372 --> 00:01:33.111
+Deschide Cum funcționează AI din bara de
+navigare.
+
+00:01:33.451 --> 00:01:37.712
+Ghidul are treisprezece capitole, grupate
+în trei părți.
+
+00:01:38.052 --> 00:01:41.883
+Cuprinsul din dreapta te duce direct la
+subiectul dorit.
+
+00:01:42.553 --> 00:01:47.893
+Fiecare capitol combină explicații,
+demonstrații și o întrebare de verificare.
+
+00:01:48.233 --> 00:01:52.889
+În cuprins poți urmări ce capitole ai
+terminat și unde să continui.
+
+00:01:53.559 --> 00:01:57.762
+Din traseu poți răsfoi și modulele înainte
+de înscriere.
+
+00:01:58.102 --> 00:02:03.466
+Când deschizi unul, pagina îți arată ce
+poți citi și de unde activezi exercițiile,
+
+00:02:03.806 --> 00:02:05.942
+atelierele și evaluarea.
+
+00:02:06.612 --> 00:02:09.665
+Pentru cursul complet alegi Înscriere.
+
+00:02:10.005 --> 00:02:14.777
+Scrii numele care va apărea pe diplomă și
+adresa de e-mail pentru plată.
+
+00:02:15.117 --> 00:02:19.529
+Butonul de cinci euro deschide plata
+securizată prin Stripe.
+
+00:02:19.869 --> 00:02:21.668
+Este o plată unică.
+
+00:02:22.338 --> 00:02:25.357
+După confirmare, accesul este activ.
+
+00:02:25.697 --> 00:02:29.180
+Acum vezi versiunea pentru un cursant
+înscris.
+
+00:02:29.520 --> 00:02:31.958
+Dacă revii pe alt dispozitiv,
+
+00:02:32.298 --> 00:02:37.464
+în formularul de recuperare folosești
+adresa de la plată și datele chitanței.
+
+00:02:38.134 --> 00:02:41.316
+Toate cele șapte module au aceeași
+organizare.
+
+00:02:41.656 --> 00:02:43.246
+Sus vezi titlul.
+
+00:02:43.586 --> 00:02:49.051
+Sub el găsești cele două lecții din manual
+și butoanele care te duc direct la atelier
+
+00:02:49.051 --> 00:02:50.076
+și la instrumente.
+
+00:02:50.746 --> 00:02:54.287
+În dreapta, lista de verificare arată ce
+ai încheiat.
+
+00:02:54.627 --> 00:02:58.493
+Mai jos găsești pașii de lucru și
+verificarea rapidă.
+
+00:02:58.833 --> 00:03:03.431
+Poți restrânge lecția la pași și poți
+reveni la explicațiile complete.
+
+00:03:04.101 --> 00:03:09.360
+Primul modul, Conversație și agenți,
+reunește constructorul de instrucțiuni,
+
+00:03:09.700 --> 00:03:12.962
+schema buclei unui agent și fișa
+sarcinilor.
+
+00:03:13.302 --> 00:03:17.401
+Bara de sus îți permite să treci direct la
+modulul următor.
+
+00:03:18.071 --> 00:03:20.044
+În Proiecte și fișiere,
+
+00:03:20.384 --> 00:03:26.344
+atelierul Dosarul săptămânii se află lângă
+constructorul de context și instrucțiunile
+
+00:03:26.344 --> 00:03:26.886
+proiectului.
+
+00:03:27.226 --> 00:03:31.440
+Fiecare buton te duce la instrumentul ales
+din aceeași pagină.
+
+00:03:32.110 --> 00:03:37.068
+În Prompturi și prototipuri ai atelierul
+pentru previzualizarea unei pagini,
+
+00:03:37.408 --> 00:03:40.670
+constructorul de prompturi și grila de
+testare.
+
+00:03:41.010 --> 00:03:44.609
+Le găsești în același loc, sub titlul
+modulului.
+
+00:03:45.279 --> 00:03:49.401
+Memorie și surse adaugă laboratorul de
+evaluare,
+
+00:03:49.741 --> 00:03:52.899
+exercițiul de memorie și fișa de client.
+
+00:03:53.239 --> 00:03:57.825
+În laborator poți compara răspunsuri cu
+documentele din care provin.
+
+00:03:58.495 --> 00:04:03.486
+În Competențe și delegare găsești fișa
+unei competențe și generatorul de
+
+00:04:03.486 --> 00:04:03.940
+skill-uri.
+
+00:04:04.280 --> 00:04:09.377
+De aici pregătești instrucțiunile pentru o
+sarcină pe care vrei să o refolosești.
+
+00:04:10.047 --> 00:04:14.307
+Automatizări și control cuprinde
+simulatorul unui agent,
+
+00:04:14.647 --> 00:04:18.177
+fluxurile de lucru și sarcinile
+programate.
+
+00:04:18.517 --> 00:04:23.625
+Simulatorul arată unde intervine
+utilizatorul ca să verifice sau să aprobe
+
+00:04:23.625 --> 00:04:24.554
+o acțiune.
+
+00:04:25.224 --> 00:04:31.017
+Ultima stație, Servicii și evaluare,
+reunește calculatorul de productivitate,
+
+00:04:31.357 --> 00:04:34.991
+jurnalul pe cinci zile și verificarea
+rezultatului.
+
+00:04:35.331 --> 00:04:39.848
+Aici urmărești timpul și calitatea
+lucrului înainte de evaluarea finală.
+
+00:04:40.518 --> 00:04:44.221
+Manual integral deschide cartea în aceeași
+aplicație.
+
+00:04:44.561 --> 00:04:47.150
+În stânga ai cuprinsul și căutarea.
+
+00:04:47.490 --> 00:04:51.856
+Alegi un rezultat și pasajul se deschide
+în partea dreaptă.
+
+00:04:52.526 --> 00:04:55.916
+Catalogul cuprinde patruzeci și opt de
+skill-uri.
+
+00:04:56.256 --> 00:05:00.424
+Poți căuta după un cuvânt sau restrânge
+lista după categorie.
+
+00:05:00.764 --> 00:05:05.663
+Din fișa unui skill de business poți copia
+cererea sau descărca arhiva.
+
+00:05:06.333 --> 00:05:09.723
+Glosarul îți explică termenii pe care îi
+întâlnești.
+
+00:05:10.063 --> 00:05:15.277
+Pentru întrebări despre folosirea
+aplicației, deschide Ajutor și caută, de
+
+00:05:15.277 --> 00:05:15.799
+exemplu,
+
+00:05:16.139 --> 00:05:18.449
+cum se salvează progresul.
+
+00:05:19.119 --> 00:05:22.428
+Progresul se salvează automat în browser.
+
+00:05:22.768 --> 00:05:26.750
+În partea de jos a paginii ai două moduri
+de a-l lua cu tine.
+
+00:05:27.090 --> 00:05:31.838
+Poți crea un link de continuare sau poți
+descărca un fișier cu progresul.
+
+00:05:32.508 --> 00:05:37.628
+Pe celălalt dispozitiv deschizi aplicația
+și alegi Încarcă progresul.
+
+00:05:37.968 --> 00:05:40.244
+Selectezi fișierul salvat.
+
+00:05:40.584 --> 00:05:46.296
+Dacă ai cumpărat cursul, poți reactiva
+separat accesul din pagina de înscriere.
+
+00:05:46.966 --> 00:05:51.088
+Pe telefon, conținutul se așază pe o
+singură coloană.
+
+00:05:51.428 --> 00:05:55.352
+Într-un modul, bara de jos deschide lista
+de verificare.
+
+00:05:55.692 --> 00:05:58.281
+O închizi și revii în același loc.
+
+00:05:58.951 --> 00:06:01.551
+Când ești gata, deschide Testul final.
+
+00:06:01.891 --> 00:06:06.106
+Mai întâi poți alege antrenamentul cu
+douăzeci și șapte de întrebări.
+
+00:06:06.446 --> 00:06:11.496
+Primești explicații după răspuns, iar
+scorul de antrenament este separat.
+
+00:06:12.166 --> 00:06:15.208
+La evaluare răspunzi la douăzeci de
+întrebări.
+
+00:06:15.548 --> 00:06:18.543
+Urmărești contorul din panoul Rezultat.
+
+00:06:18.883 --> 00:06:22.935
+După ce ajunge la douăzeci, apeși Verifică
+răspunsurile.
+
+00:06:23.605 --> 00:06:27.785
+Panoul afișează punctajul și modulele pe
+care le poți reciti.
+
+00:06:28.125 --> 00:06:31.701
+Pragul de promovare este șaisprezece din
+douăzeci.
+
+00:06:32.041 --> 00:06:37.474
+În acest exemplu, cursantul a promovat și
+poate deschide diploma direct din
+
+00:06:37.474 --> 00:06:37.927
+rezultat.
+
+00:06:38.597 --> 00:06:43.879
+Pe diploma de absolvire apar numele de la
+înscriere, punctajul și data.
+
+00:06:44.219 --> 00:06:47.203
+În dreapta vezi condițiile îndeplinite.
+
+00:06:47.543 --> 00:06:52.454
+Butonul de tipărire îți permite să salvezi
+documentul ca fișier PDF.
+
+00:06:53.124 --> 00:06:56.329
+Din aceeași pagină descarci portofoliul.
+
+00:06:56.669 --> 00:07:01.475
+Arhiva adună materialele de lucru,
+jurnalul și rezultatul testului.
+
+00:07:01.815 --> 00:07:06.773
+Poți păstra diploma și portofoliul pe
+dispozitiv după ce închizi aplicația.
+

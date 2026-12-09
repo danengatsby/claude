@@ -1,0 +1,235 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:06.179
+Welcome to the Claude AI Handbook, the interactive course based on Dan Enache’s book.
+
+00:00:06.179 --> 00:00:16.519
+Let’s open a lesson and see how the exercises and workshops work.
+
+00:00:17.189 --> 00:00:26.948
+The seven modules are listed in study order. Each row shows the title, lessons and progress.
+
+00:00:26.948 --> 00:00:30.713
+Open the first module, Conversations and agents.
+
+00:00:30.713 --> 00:00:36.057
+The lessons are on the left and the checklist is on the right.
+
+00:00:36.727 --> 00:00:39.296
+Open The first conversation.
+
+00:00:39.296 --> 00:00:50.309
+The example gives four facts about a photography workshop: Thursday at four, room three, and free registration.
+
+00:00:50.309 --> 00:00:54.244
+Keep these facts handy so you can check Claude’s response.
+
+00:00:54.914 --> 00:01:04.244
+In the exercise, specify your audience and the result you need.
+
+00:01:04.244 --> 00:01:08.438
+Write a short invitation for the students using the source facts.
+
+00:01:08.438 --> 00:01:13.163
+Open the sample response and compare it with yours.
+
+00:01:13.833 --> 00:01:19.084
+The next question introduces a mistake: the invitation mentions a prize.
+
+00:01:19.084 --> 00:01:26.649
+If you publish it just because it sounds convincing, the feedback explains what went wrong.
+
+00:01:26.649 --> 00:01:32.968
+Remove the prize and ask for an invitation based on the notes. The lesson is now marked complete.
+
+00:01:33.638 --> 00:01:37.833
+The workshop breaks the request into three fields.
+
+00:01:37.833 --> 00:01:47.351
+First, describe the task. Second, provide your sources. Third, state what needs checking.
+
+00:01:47.351 --> 00:01:52.355
+Change the workshop time from four to five in the afternoon.
+
+00:01:53.025 --> 00:01:59.069
+Choose Build the instruction. Check that the generated text includes the new time.
+
+00:01:59.069 --> 00:02:04.761
+Copy the instruction into a Claude conversation.
+
+00:02:04.761 --> 00:02:12.323
+Compare the invitation with the source. Does it say five o’clock?
+
+00:02:12.993 --> 00:02:15.399
+Next, open Projects and files.
+
+00:02:15.399 --> 00:02:22.194
+The weekly report covers October twelfth through eighteenth.
+
+00:02:22.194 --> 00:02:29.257
+There are four notes. The October ninth budget and October twenty-first delivery fall outside that period.
+
+00:02:29.926 --> 00:02:35.398
+Select the poster approved on the thirteenth and the printing delay on the sixteenth.
+
+00:02:35.398 --> 00:02:43.741
+Generate the report. The poster is a decision, while the delay is a blocker.
+
+00:02:43.741 --> 00:02:48.269
+Each finding includes the date of the underlying note.
+
+00:02:48.939 --> 00:02:52.727
+In module three, build a presentation page.
+
+00:02:52.727 --> 00:02:57.223
+Enter the workshop name, opening times and contact address.
+
+00:02:57.223 --> 00:03:05.171
+For example, set the pottery workshop’s Sunday hours to eleven until two.
+
+00:03:05.171 --> 00:03:15.623
+Choose Build the prototype. Check the hours and contact address in the phone preview.
+
+00:03:15.623 --> 00:03:24.647
+If something is wrong, edit the field and rebuild. This tests one change at a time.
+
+00:03:25.317 --> 00:03:30.940
+The evaluation lab gives you two documents about a club’s opening hours.
+
+00:03:30.940 --> 00:03:39.097
+The April document says nine. The August revision changes this to ten starting September first.
+
+00:03:39.097 --> 00:03:42.522
+The question asks about July and October.
+
+00:03:43.192 --> 00:03:46.875
+Method A says ten both times.
+
+00:03:46.875 --> 00:03:53.999
+Method B says nine in July and ten in October, with a source for each answer.
+
+00:03:53.999 --> 00:04:00.670
+Choose your conclusion. The feedback compares the two methods on this sample.
+
+00:04:00.670 --> 00:04:04.083
+A different archive would call for different examples.
+
+00:04:04.753 --> 00:04:09.435
+In Skills and delegation, open the skill worksheet.
+
+00:04:09.435 --> 00:04:12.817
+The example is about archiving club documents.
+
+00:04:12.817 --> 00:04:21.795
+Assign costs to the first contributor and finding past decisions by date to the second.
+
+00:04:22.465 --> 00:04:24.407
+Generate the worksheet.
+
+00:04:24.407 --> 00:04:32.041
+Each contributor provides a finding, source, date and supporting passage.
+
+00:04:32.041 --> 00:04:36.654
+The coordinator compares the evidence and records contradictions.
+
+00:04:36.654 --> 00:04:40.589
+Copy the worksheet for your own research.
+
+00:04:41.259 --> 00:04:45.315
+The simulator in module six asks you to make three decisions.
+
+00:04:45.315 --> 00:04:54.110
+Two identical copies of a note arrive. Record the decision once and log the duplicate.
+
+00:04:54.110 --> 00:05:02.577
+Next, a run stopped after saving its draft. Check the saved state before restarting.
+
+00:05:03.247 --> 00:05:10.730
+The last decision concerns distribution. The agent’s instructions require the secretary’s approval.
+
+00:05:10.730 --> 00:05:14.646
+Hand over the draft and pause distribution.
+
+00:05:14.646 --> 00:05:22.417
+The log records all three checks. Restart the simulation to try other answers.
+
+00:05:23.087 --> 00:05:28.698
+In module seven, the calculator compares manual and assisted work.
+
+00:05:28.698 --> 00:05:32.335
+The manual process takes sixty minutes.
+
+00:05:32.335 --> 00:05:39.365
+With Claude, allow ten minutes for drafting, twenty for checking and fifteen for corrections.
+
+00:05:39.365 --> 00:05:42.477
+Initial setup takes ten hours.
+
+00:05:43.147 --> 00:05:49.945
+Calculate the savings. Assisted work takes forty-five minutes per delivery.
+
+00:05:49.945 --> 00:05:56.741
+You save fifteen minutes each time and recover setup time after forty deliveries.
+
+00:05:56.741 --> 00:06:04.290
+Change checking time to thirty minutes and recalculate. Savings fall to five minutes.
+
+00:06:04.960 --> 00:06:09.375
+Open Full handbook and search for “project.”
+
+00:06:09.375 --> 00:06:18.194
+The results show matching sections. Choose one to read the passage.
+
+00:06:18.194 --> 00:06:22.792
+If you know the chapter, use the contents instead.
+
+00:06:23.462 --> 00:06:29.668
+Return to the home page. The counters reflect the activities you have completed.
+
+00:06:29.668 --> 00:06:33.294
+Progress is saved in this browser.
+
+00:06:33.294 --> 00:06:42.527
+To continue on another device, use a continuation link or download your progress file.
+
+00:06:43.197 --> 00:06:53.594
+Save a copy. Then open the course on your other device and import your progress.
+
+00:06:53.594 --> 00:07:01.423
+If you purchased the course, you can also restore access on the new device.
+
+00:07:02.093 --> 00:07:08.958
+For a new enrollment, enter your certificate name and payment email.
+
+00:07:08.958 --> 00:07:17.413
+The Claude course costs five euros, paid once. The Agent course has a separate enrollment.
+
+00:07:18.083 --> 00:07:23.229
+If you’ve already paid, open the recovery form.
+
+00:07:23.229 --> 00:07:32.590
+Enter your payment email and Stripe receipt number or URL to restore access.
+
+00:07:33.260 --> 00:07:38.233
+The final test also offers a set of twenty-seven practice questions.
+
+00:07:38.233 --> 00:07:45.542
+Start practicing. After choosing an answer, read the explanation.
+
+00:07:45.542 --> 00:07:50.000
+Practice does not affect the final score.
+
+00:07:50.670 --> 00:07:58.281
+Answer all twenty questions in the final test. The counter shows how many you’ve answered.
+
+00:07:58.281 --> 00:08:06.597
+Select Check answers. Sixteen correct answers are needed to pass.
+
+00:08:07.267 --> 00:08:15.958
+Open Certificate to see the name and requirements. A preview appears until you pass.
+
+00:08:15.958 --> 00:08:20.025
+After passing, save the certificate as a PDF.
+
+00:08:20.025 --> 00:08:24.681
+Download the portfolio to keep the materials you used during the course.

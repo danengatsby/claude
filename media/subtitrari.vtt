@@ -1,0 +1,476 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.030
+Bine ai venit la Manualul Claude AI,
+
+00:00:03.030 --> 00:00:06.179
+cursul interactiv după
+cartea lui Dan Enache.
+
+00:00:06.179 --> 00:00:09.352
+În acest tur lucrăm direct în aplicație.
+
+00:00:09.352 --> 00:00:13.059
+Vei vedea cum transformi
+notițele în instrucțiuni,
+
+00:00:13.059 --> 00:00:16.519
+cum verifici un rezultat
+și cum păstrezi ce ai lucrat.
+
+00:00:17.189 --> 00:00:22.579
+Pe pagina de start, cele șapte module
+sunt așezate în ordinea de studiu.
+
+00:00:22.579 --> 00:00:26.948
+Fiecare rând arată titlul,
+lecțiile și progresul tău.
+
+00:00:26.948 --> 00:00:30.713
+Alege primul modul,
+Conversație și agenți.
+
+00:00:30.713 --> 00:00:33.212
+În stânga lucrezi la lecții.
+
+00:00:33.212 --> 00:00:36.057
+În dreapta găsești lista de verificare.
+
+00:00:36.727 --> 00:00:39.296
+Deschide Prima conversație.
+
+00:00:39.296 --> 00:00:44.140
+Exemplul pornește de la patru
+informații despre atelierul foto.
+
+00:00:44.140 --> 00:00:50.309
+Are loc joi, la ora șaisprezece, în sala
+trei, iar înscrierea este gratuită.
+
+00:00:50.309 --> 00:00:54.244
+Dacă le ai în față, poți verifica
+imediat ce scrie Claude.
+
+00:00:54.914 --> 00:00:59.794
+În câmpul de exercițiu, începe
+cu publicul și rezultatul dorit.
+
+00:00:59.794 --> 00:01:04.244
+Scrie: pregătește o invitație
+scurtă pentru elevi.
+
+00:01:04.244 --> 00:01:08.438
+Adaugă ziua, ora, sala
+și condiția de înscriere.
+
+00:01:08.438 --> 00:01:13.163
+Sub câmp poți deschide o variantă
+de răspuns și o poți compara cu a ta.
+
+00:01:13.833 --> 00:01:19.084
+Următoarea întrebare introduce o greșeală:
+în invitație apare un premiu.
+
+00:01:19.084 --> 00:01:23.256
+Dacă alegi să publici textul
+fiindcă sună convingător,
+
+00:01:23.256 --> 00:01:26.649
+primești o explicație și poți reîncerca.
+
+00:01:26.649 --> 00:01:30.913
+Elimină premiul și cere
+o versiune bazată pe notițe.
+
+00:01:30.913 --> 00:01:32.968
+Acum lecția apare bifată.
+
+00:01:33.638 --> 00:01:37.833
+Mai jos, atelierul împarte
+cererea în trei câmpuri.
+
+00:01:37.833 --> 00:01:40.263
+În primul formulezi sarcina.
+
+00:01:40.263 --> 00:01:43.911
+În al doilea lași
+informațiile disponibile.
+
+00:01:43.911 --> 00:01:47.351
+În al treilea precizezi
+ce trebuie verificat.
+
+00:01:47.351 --> 00:01:52.355
+Schimbă, de exemplu, ora atelierului
+din șaisprezece în șaptesprezece.
+
+00:01:53.025 --> 00:01:55.966
+Apasă Construiește instrucțiunea.
+
+00:01:55.966 --> 00:01:59.069
+Ora nouă apare în textul generat.
+
+00:01:59.069 --> 00:02:02.191
+Butonul Copiază textul
+îți permite să duci
+
+00:02:02.191 --> 00:02:04.761
+cererea într-o conversație cu Claude.
+
+00:02:04.761 --> 00:02:08.909
+La întoarcere, compară
+invitația primită cu sursa.
+
+00:02:08.909 --> 00:02:12.323
+Verifică dacă ora a rămas șaptesprezece.
+
+00:02:12.993 --> 00:02:15.399
+Trecem la Proiecte și fișiere.
+
+00:02:15.399 --> 00:02:18.842
+În Dosarul săptămânii
+trebuie să faci un raport
+
+00:02:18.842 --> 00:02:22.194
+pentru intervalul doisprezece
+până la optsprezece octombrie.
+
+00:02:22.194 --> 00:02:23.986
+Ai patru note.
+
+00:02:23.986 --> 00:02:26.245
+Bugetul din nouă octombrie și livrarea
+
+00:02:26.245 --> 00:02:29.257
+din douăzeci și unu sunt
+în afara intervalului.
+
+00:02:29.926 --> 00:02:35.398
+Bifează afișul aprobat pe treisprezece
+și amânarea tipăririi pe șaisprezece.
+
+00:02:35.398 --> 00:02:38.037
+Apasă Generează raportul.
+
+00:02:38.037 --> 00:02:43.741
+Citește rezultatul: afișul este o decizie,
+iar amânarea este un blocaj.
+
+00:02:43.741 --> 00:02:48.269
+Fiecare constatare păstrează
+data notei de la care ai pornit.
+
+00:02:48.939 --> 00:02:52.727
+În modulul trei construiești
+o pagină de prezentare.
+
+00:02:52.727 --> 00:02:57.223
+Atelierul cere numele,
+programul și adresa de contact.
+
+00:02:57.223 --> 00:03:02.312
+În exemplul nostru, schimbă programul
+atelierului de lut în duminică,
+
+00:03:02.312 --> 00:03:05.171
+de la unsprezece la paisprezece.
+
+00:03:05.171 --> 00:03:08.097
+Apoi apasă Construiește prototipul.
+
+00:03:08.767 --> 00:03:11.440
+În previzualizarea de telefon,
+
+00:03:11.440 --> 00:03:15.623
+citește programul afișat
+și verifică adresa de contact.
+
+00:03:15.623 --> 00:03:20.851
+Dacă observi o greșeală, modifică
+acel câmp și reconstruiește pagina.
+
+00:03:20.851 --> 00:03:24.647
+În felul acesta verifici
+efectul unei singure schimbări.
+
+00:03:25.317 --> 00:03:27.959
+În laboratorul de evaluare
+ai două documente
+
+00:03:27.959 --> 00:03:30.940
+despre ora de deschidere a unui club.
+
+00:03:30.940 --> 00:03:34.159
+Documentul din aprilie spune ora nouă.
+
+00:03:34.159 --> 00:03:39.097
+Revizia din august schimbă ora în zece,
+dar numai de la întâi septembrie.
+
+00:03:39.097 --> 00:03:42.522
+Întrebarea se referă
+la iulie și la octombrie.
+
+00:03:43.192 --> 00:03:46.875
+Metoda A folosește ora
+zece în ambele luni.
+
+00:03:46.875 --> 00:03:51.244
+Metoda B indică ora nouă în iulie
+și ora zece în octombrie,
+
+00:03:51.244 --> 00:03:53.999
+cu sursa fiecărei afirmații.
+
+00:03:53.999 --> 00:03:57.497
+Selectează concluzia
+despre această probă.
+
+00:03:57.497 --> 00:04:00.670
+Feedbackul compară cele două rezultate.
+
+00:04:00.670 --> 00:04:04.083
+Pentru altă arhivă ai avea
+nevoie de alte exemple.
+
+00:04:04.753 --> 00:04:09.435
+În Competențe și delegare deschide
+atelierul Fișa unei competențe.
+
+00:04:09.435 --> 00:04:12.817
+Tema este arhivarea
+documentelor unui club.
+
+00:04:12.817 --> 00:04:18.033
+Dă primului colaborator întrebarea
+despre costuri, iar celui de-al doilea,
+
+00:04:18.033 --> 00:04:21.795
+întrebarea despre găsirea
+unei decizii după dată.
+
+00:04:22.465 --> 00:04:24.407
+Generează fișa.
+
+00:04:24.407 --> 00:04:28.926
+Fiecare colaborator trebuie
+să predea constatarea, sursa,
+
+00:04:28.926 --> 00:04:32.041
+data și pasajul care o justifică.
+
+00:04:32.041 --> 00:04:36.654
+Coordonatorul compară dovezile
+și notează contradicțiile.
+
+00:04:36.654 --> 00:04:40.589
+Poți copia fișa ca punct
+de pornire pentru cercetarea ta.
+
+00:04:41.259 --> 00:04:45.315
+Simulatorul din modulul
+șase îți cere trei decizii.
+
+00:04:45.315 --> 00:04:49.196
+Primești două copii identice
+ale aceleiași note.
+
+00:04:49.196 --> 00:04:54.110
+Înregistrează decizia o singură
+dată și consemnează duplicatul.
+
+00:04:54.110 --> 00:04:59.326
+La pasul următor, rularea s-a
+oprit după ce a salvat schița.
+
+00:04:59.326 --> 00:05:02.577
+Verifică starea înainte să reiei lucrul.
+
+00:05:03.247 --> 00:05:07.035
+Ultima decizie privește
+distribuirea raportului.
+
+00:05:07.035 --> 00:05:10.730
+Fișa agentului cere
+aprobarea secretarului.
+
+00:05:10.730 --> 00:05:14.646
+Alege să predai schița
+și să oprești distribuirea.
+
+00:05:14.646 --> 00:05:18.713
+Jurnalul îți arată apoi cele
+trei lucruri verificate.
+
+00:05:18.713 --> 00:05:22.417
+Poți relua simularea pentru a
+încerca alte răspunsuri.
+
+00:05:23.087 --> 00:05:28.698
+În modulul șapte, calculatorul compară
+un proces manual cu unul asistat.
+
+00:05:28.698 --> 00:05:32.335
+Exemplul manual durează
+șaizeci de minute.
+
+00:05:32.335 --> 00:05:35.299
+Cu Claude ai zece minute de redactare,
+
+00:05:35.299 --> 00:05:39.365
+douăzeci de verificare
+și cincisprezece de corectare.
+
+00:05:39.365 --> 00:05:42.477
+Configurarea inițială durează zece ore.
+
+00:05:43.147 --> 00:05:45.937
+Apasă Calculează economia.
+
+00:05:45.937 --> 00:05:49.945
+Totalul asistat este
+de patruzeci și cinci de minute.
+
+00:05:49.945 --> 00:05:52.925
+Economisești cincisprezece
+minute la fiecare livrare
+
+00:05:52.925 --> 00:05:56.741
+și recuperezi configurarea
+după patruzeci de livrări.
+
+00:05:56.741 --> 00:06:01.550
+Schimbă durata verificării la treizeci
+de minute și recalculează.
+
+00:06:01.550 --> 00:06:04.290
+Economia scade la cinci minute.
+
+00:06:04.960 --> 00:06:09.375
+Din Manual integral, scrie
+«proiect» în câmpul de căutare.
+
+00:06:09.375 --> 00:06:13.791
+Lista se restrânge la secțiunile
+care conțin cuvântul.
+
+00:06:13.791 --> 00:06:18.194
+Selectează un rezultat pentru a
+citi pasajul în aplicație.
+
+00:06:18.194 --> 00:06:22.792
+Dacă știi deja capitolul,
+îl poți alege direct din cuprins.
+
+00:06:23.462 --> 00:06:26.007
+Revino la pagina de start.
+
+00:06:26.007 --> 00:06:29.668
+În dreptul modulelor apar
+activitățile bifate.
+
+00:06:29.668 --> 00:06:33.294
+Progresul se salvează în acest browser.
+
+00:06:33.294 --> 00:06:35.490
+Pentru a continua pe alt dispozitiv,
+
+00:06:35.490 --> 00:06:39.125
+în partea de jos a
+paginii ai două opțiuni:
+
+00:06:39.125 --> 00:06:42.527
+un link de continuare sau
+un fișier cu progresul.
+
+00:06:43.197 --> 00:06:47.275
+Cu Salvează progresul
+în fișier descarci o copie.
+
+00:06:47.275 --> 00:06:49.766
+Pe celălalt dispozitiv deschizi cursul
+
+00:06:49.766 --> 00:06:53.594
+și alegi opțiunea
+de încărcare a progresului.
+
+00:06:53.594 --> 00:06:58.567
+Dacă ai cumpărat cursul și dispozitivul
+nou îți cere înscrierea,
+
+00:06:58.567 --> 00:07:01.423
+poți recupera accesul cu datele plății.
+
+00:07:02.093 --> 00:07:04.993
+În pagina de înscriere
+completezi numele care trebuie
+
+00:07:04.993 --> 00:07:08.958
+să apară pe diplomă și adresa
+de e-mail pentru plată.
+
+00:07:08.958 --> 00:07:14.313
+Accesul complet la cursul Claude
+costă cinci euro, o singură dată.
+
+00:07:14.313 --> 00:07:17.413
+Cursul Agent are propria înscriere.
+
+00:07:18.083 --> 00:07:23.229
+Dacă ai plătit deja cursul Claude,
+deschide formularul de recuperare.
+
+00:07:23.229 --> 00:07:28.852
+Introdu adresa de e-mail folosită
+la plată și numărul sau adresa chitanței.
+
+00:07:28.852 --> 00:07:32.590
+Așa poți reactiva accesul
+pe dispozitivul curent.
+
+00:07:33.260 --> 00:07:38.233
+În Testul final găsești și un antrenament
+cu douăzeci și șapte de întrebări.
+
+00:07:38.233 --> 00:07:41.568
+Deschide-l și apasă Începe exersarea.
+
+00:07:41.568 --> 00:07:45.542
+După ce alegi un răspuns,
+citește explicația.
+
+00:07:45.542 --> 00:07:50.000
+Rezultatul antrenamentului nu
+intră în punctajul testului final.
+
+00:07:50.670 --> 00:07:54.900
+Pentru evaluare răspunzi la toate
+cele douăzeci de întrebări.
+
+00:07:54.900 --> 00:07:58.281
+Contorul arată câte răspunsuri ai ales.
+
+00:07:58.281 --> 00:08:02.383
+După ce le-ai completat,
+apasă butonul de verificare.
+
+00:08:02.383 --> 00:08:06.597
+Pragul de promovare este
+de șaisprezece răspunsuri corecte.
+
+00:08:07.267 --> 00:08:12.031
+Deschide Diploma pentru a vedea
+numele și condițiile de eliberare.
+
+00:08:12.031 --> 00:08:15.958
+Până la promovare apare
+marcajul de previzualizare.
+
+00:08:15.958 --> 00:08:20.025
+După promovare poți salva
+diploma în format PDF.
+
+00:08:20.025 --> 00:08:24.681
+Tot aici poți descărca portofoliul
+cu materialele la care ai lucrat.
+

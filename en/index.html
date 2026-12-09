@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude AI Handbook · Interactive Course</title>
+<meta name="claude:search" content="An interactive course based on Dan Enache’s handbook. Across 7 modules and 14 lessons, go from your first Claude conversation to a tested project, a final test and a certificate.">
+<meta name="description" content="An interactive course based on Dan Enache’s handbook. Across 7 modules and 14 lessons, go from your first Claude conversation to a tested project, a final test and a certificate.">
+<link rel="canonical" href="https://claude.danenachesoft.space/en/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://claude.danenachesoft.space/en/">
+<meta property="og:title" content="Claude AI Handbook">
+<meta property="og:description" content="An interactive course based on Dan Enache’s handbook. Across 7 modules and 14 lessons, go from your first Claude conversation to a tested project, a final test and a certificate.">
+<meta property="og:image" content="https://claude.danenachesoft.space/en/media/prezentare-aplicatie.jpg?v=353df4b82dc4">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="Claude AI Handbook app overview">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/agent/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/curs.css">
+<link rel="alternate" hreflang="ro" href="https://claude.danenachesoft.space/">
+<link rel="alternate" hreflang="en" href="https://claude.danenachesoft.space/en/">
+<script src="/limba.js"></script>
+</head>
+<body>
+<a class="skip" href="#start" id="skip">Skip to content</a>
+<header class="band">
+ <div class="wrap">
+  <nav class="language-switch" aria-label="App language">
+   <a data-course-language="ro" lang="ro" hreflang="ro" aria-label="Română" href="/?lang=ro">RO</a>
+   <a data-course-language="en" lang="en" hreflang="en" aria-label="English" href="/en/" aria-current="true">EN</a>
+  </nav>
+  <div class="btop">
+   <div>
+    <h1><a class="home-title" href="#start" aria-label="Claude AI Handbook home">Claude AI Handbook</a> <span class="curm" id="curm" hidden></span></h1>
+    <p>An interactive course based on Dan Enache’s handbook. Across 7 modules and 14 lessons, go from your first Claude conversation to a tested project, a final test and a certificate.</p>
+   </div>
+   <div class="bside">
+    <div class="figs">
+     <div class="fg"><b id="fProg">0%</b><span>of checklist items</span></div>
+     <div class="fg"><b id="fMod">0/7</b><span>modules completed</span></div>
+     <div class="fg"><b id="fTest">–</b><span>final test</span></div>
+    </div>
+    <div class="bact">
+     <a class="hlp" href="#ajutor" data-nav="ajutor"><span class="qm" aria-hidden="true">?</span><span class="ht">Help</span></a>
+    </div>
+   </div>
+  </div>
+  <nav class="route" id="route" aria-label="Course outline"></nav>
+  <div class="sub">
+   <a class="pill go" id="resume-reading" hidden></a>
+   <a class="pill go" id="cont" href="#ghid">Start for free</a>
+   <a class="pill" href="#manual" data-nav="manual">Full handbook</a>
+   <a class="pill" href="#inscriere" data-nav="inscriere">Enrollment</a>
+   <a class="pill" href="#start" data-nav="start">Start here</a>
+   <a class="pill" href="#ghid" data-nav="ghid">How AI works</a>
+   <a class="pill" href="#skilluri" data-nav="skilluri">Catalog of 48 skills</a>
+   <a class="pill" href="#glosar" data-nav="glosar">Glossary</a>
+   <a class="pill vidb" id="prezentare-claude" href="media/prezentare-aplicatie.mp4?v=05506cfcd27d"><span class="vplay" aria-hidden="true"></span>How to use the app · 7 min</a>
+   <span class="pill who" id="who" title="Enrolled learner" hidden><span class="whoi" aria-hidden="true">✓</span><span class="sr">Trainee registered: </span><span id="whon"></span></span>
+  </div>
+ </div>
+</header>
+
+<main>
+<div class="wrap"><div class="pban" id="pban" hidden role="region" aria-label="Progress transfer"><p id="pbant" aria-live="polite"></p><div class="row"><button class="btn pri" type="button" id="pbany">Load progress</button><button class="btn" type="button" id="pbann">Cancel</button></div></div></div>
+<!-- ============ PREZENTARE ============ -->
+<section class="view" data-v="start" hidden>
+ <div class="wrap home">
+  <div>
+   <h2>Start here</h2>
+   <p class="res">Start with your first Claude conversation and build a project you can test. Each module brings together two lessons, a hands-on workshop and practical tools.</p>
+   <h3>The seven modules</h3>
+   <p class="muted">Try one module a day. Each ends with something you can put to work the next day.</p>
+   <div class="mt20 mrows" id="mrows"></div>
+   <h3>Your first 10 minutes with Claude</h3>
+   <p>You've never used Claude before? Take these four steps before Module 1.</p>
+   <p class="bprog" data-bprog="first"></p>
+   <ol class="bs" id="first"></ol>
+   <div class="tool gstart" id="ghidtool">
+    <h4>Beginner’s guide: how AI and agents work</h4>
+    <p class="muted">Understand the basics before you start building. This 13-chapter guide takes about 45 minutes and includes examples you can try right on the page. No formulas or programming required.</p>
+    <ol class="gparts">
+     <li><b>How an AI model works</b><span>How it learns and generates answers, tokens, the context window, and why it can make mistakes</span></li>
+     <li><b>How an agent works</b><span>Tools and the agent loop, what the agent can access, connectors, and scheduled tasks</span></li>
+     <li><b>How to use AI thoughtfully</b><span>Prompt injection in email and common myths about AI</span></li>
+    </ol>
+    <p id="gstat"></p>
+   </div>
+   <div class="tool" id="plantool">
+    <h4>Which Claude plan do you use?</h4>
+    <p class="muted">The course can be completed on any plan, including the free one. Choose yours and we'll show you the right steps.</p>
+    <div class="chips" id="plans"></div>
+    <p class="m14" id="plantxt" aria-live="polite"></p>
+   </div>
+   <div class="tool" id="uimap">
+    <h4>A guide to the Claude interface</h4>
+    <p class="muted">Use this map to find the Claude controls mentioned in the course. When a lesson says “map: area 2,” look for that number here.</p>
+    <div id="uimapb"></div>
+   </div>
+   <p class="note pnote"><b>Free:</b> the beginner’s guide, catalog of 48 skills, glossary and help. You can read modules M1–M7 at any time. <b>The full course costs €5</b> as a one-time payment. After <a href="#inscriere">enrolling</a>, you can use the module steps, tools and checks, take the final test and, if you pass, receive a certificate in your name.</p>
+   <h3>What’s in each module</h3>
+   <div class="how">
+    <div><b>1. Lessons and workshop</b><p>You read the two lessons in the manual, try the exercises and apply what you learned in the workshop.</p></div>
+    <div><b>2. How it works behind the scenes</b><p>Learn what happens when you follow the module steps, with links to the guide chapters that explain the ideas in more detail.</p></div>
+    <div><b>3. Step by step</b><p>Follow the steps in order, with ready-to-copy prompts and a description of what to expect after each step.</p></div>
+    <div><b>4. Full lesson</b><p>The explanations, examples and tools are available from the start. To see only the actions, choose “Steps only” at the top of a module.</p></div>
+    <div><b>5. Checkboxes and checklist</b><p>Check off each step as you complete it. The module checklist updates along with it. A module is complete when every item is checked.</p></div>
+    <div><b>6. Quick check</b><p>Answer two questions at the end and read the explanations. They do not count toward the final test; they help you review what you learned.</p></div>
+   </div>
+   <div class="tool" id="caltool">
+    <h4>Your study plan</h4>
+    <p class="muted">The entire course is about 6 hours of work, in 8 sessions (guide and the 7 modules), then 5 days of using the agent and the final test. Choose when you work and put the sessions on the calendar, so you don't delay them.</p>
+    <div class="g2">
+     <div class="fld"><label for="cs">I'm starting on</label><input type="date" id="cs" data-b="cal.start"></div>
+     <div class="fld"><label for="ct">At</label><input type="time" id="ct" data-b="cal.time"></div>
+    </div>
+    <p class="lbl mt14">On these days</p>
+    <div class="chips" id="cdays"></div>
+    <ol class="calp" id="calp"></ol>
+    <p class="prog" id="cals"></p>
+    <div class="row"><button class="btn pri" type="button" id="calics">Add to calendar (.ics)</button></div>
+    <p class="muted mt10" id="calnote">The file opens with Google Calendar, Outlook or phone calendar. Each session has a reminder 10 minutes before and the link to the module.</p>
+    <p class="muted mt10" id="calnf" hidden>In the preview of Claude, the downloads are blocked. Open the course on the site to download the calendar file.</p>
+   </div>
+   <h3>How to earn your certificate</h3>
+   <ol>
+    <li><a href="#inscriere">Enroll in the course</a> and pay the one-time €5 fee. Until then, you can read the modules.</li>
+    <li>You go through the guide and the 7 modules, with their steps, tools and checks.</li>
+    <li>Pass the final test with at least 16 correct answers out of 20. You can retake it as often as you like.</li>
+    <li>Receive a certificate in the name you provided during enrollment and save it as a PDF.</li>
+   </ol>
+  </div>
+  <aside class="mt0 side">
+   <div class="panel">
+    <h3>Tips for beginners</h3>
+    <ul class="ul4 tips">
+     <li><b>You can’t break anything.</b> In this course, the agent prepares drafts; you decide what gets sent.</li>
+     <li><b>Write as you would to a colleague:</b> use ordinary sentences. There are no magic words.</li>
+     <li><b>Claude can be wrong.</b> Check the numbers, names and dates before using the result.</li>
+     <li><b>Never share passwords,</b> national ID numbers or card numbers.</li>
+     <li><b>The buttons in Claude are in English.</b> We write them in the guide as they appear; the translation is in <a href="#glosar">Glossary</a>.</li>
+     <li><b>Something unclear?</b> Ask Claude: “Explain that more simply.”</li>
+     <li><b>Progress saves itself,</b> in this browser.</li>
+    </ul>
+   </div>
+   <div class="panel">
+    <h3>Your role</h3>
+    <p class="prog">Choose a role to see the skills that are most relevant to you. You can change it at any time.</p>
+    <div class="chips" id="roles"></div>
+   </div>
+   <div class="panel">
+    <h3>About the course</h3>
+    <p><b>To whom it is addressed:</b> Beginners. Entrepreneurs, freelancers, managers and small teams who have not used AI or used it as a chat and want to delegate repetitive work. You don't write code. Module 6 has an optional part for technical ones.</p>
+    <p class="mb4"><b>What you need:</b></p>
+    <ul class="ul4">
+     <li>An Internet computer. The configuration steps are easier on the computer than on the phone.</li>
+     <li>A Claude account. The course can be completed and on the free plan: where a step requires a paid plan (scheduled tasks, search in previous conversations), you have a free version.</li>
+     <li>A Google account (Gmail, Calendar, Drive) for module 6.</li>
+     <li>30–60 minutes on the module.</li>
+    </ul>
+   </div>
+   <div class="note"><b>Note about the interface.</b> Status of described functions: December 2026. Claude is often updated. Since November 2026, the Customize menu in the side bar is called Plugins (claude.ai / plugins); there you can find skills, connectors and plugins. If a button has another name on it, it's looking for the function by the role, not by the label.</div>
+   <div class="note"><b>Sources.</b> Official links are at the end of each module. The features described were checked in December 2026, in the official documentation Claude: Cowork and Chat, Projects, Memory and Search in Conversations, Custom Skills, Use of skills, Plugins Page, Plugins, Google Workspace Connectors, Personalized Connectors through MCP, Programmed Tasks, Claude Agent SDK.</div>
+  </aside>
+ </div>
+</section>
+
+<!-- ============ GHID ============ -->
+<section class="view" data-v="ghid" hidden>
+ <div class="wrap">
+  <header class="mh">
+   <h2>Beginner’s guide: how AI and agents work</h2>
+   <p class="res"><b>What you’ll learn:</b> You understand what happens in the back when you work with Claude. You know why he responds to how he responds, why he sometimes makes mistakes and how an agent works, so every step of the modules makes sense.</p>
+   <div class="mnav"><p class="dur"><b>Duration:</b> about 45 minutes · 13 chapters · without programming</p><nav class="toc" id="gtoc" aria-label="Parts of the Guide"></nav></div>
+  </header>
+  <div class="mod">
+   <div class="body" id="gbody"></div>
+   <aside class="side" id="gside" aria-label="The chapters of the guide"></aside>
+  </div>
+ </div>
+</section>
+
+<!-- ============ M1 ============ -->
+<section class="view" data-v="m1" hidden>
+ <div class="wrap">
+  <header class="mh">
+   <h2>M1 · Conversations and agents</h2>
+   <p class="res"><b>Result in the business:</b> You understand what an agent does, what it's built from, and where it can lock. You're not blocking out of ignorance.</p>
+  </header>
+  <div class="mod">
+   <div class="body">
+      <div class="pic">
+   <div class="fig" id="loopfig"><svg id="loopsvg" role="img" aria-label="Agent Loop: Your application, plan, act, check; if the target is not achieved, adjust the plan and resume; if yes, deliver. The context of the agent feeds every step."></svg></div>
+   <div class="loopbar">
+    <div aria-live="polite"><b id="lnum">Step 1 of 8</b> · <b id="ltit"></b><p id="ltxt"></p><p class="muted">Illustrative example: the agent makes an offer for the client X.</p></div>
+    <div class="row noprint"><button class="btn" type="button" id="lprev">Back</button><button class="btn" type="button" id="lplay">Pause</button><button class="btn pri" type="button" id="lnext">Next step</button></div>
+   </div>
+  </div>
+    <h3>1.1 Chatbot or agent?</h3>
+    <p>A chatbot answers a question. An agent gets a goal and he's going through with it: he makes a plan, he uses tools (web, files, email, calendar), checks what he's got and delivers something ready to use.</p>
+    <div class="tw"><table class="stack"><thead><tr><th></th><th>Chatbot</th><th>Agent</th></tr></thead><tbody>
+     <tr><td>Coming</td><td>One question</td><td>A target</td></tr>
+     <tr><td>Work</td><td>One response</td><td>More steps with tools</td></tr>
+     <tr><td>He has access to</td><td>What do you write in the chat room?</td><td>Files, apps, web, memory</td></tr>
+     <tr><td>Deliver</td><td>Text</td><td>Document, email draft, calendar event, report</td></tr>
+     <tr><td>Example</td><td>How do I write an offer?</td><td>Make the offer to customer X from his last email and put it in Drive.</td></tr>
+    </tbody></table></div>
+
+    <h3>1.2 The 5 pieces of an agent</h3>
+    <div class="tw"><table class="stack"><thead><tr><th>Part</th><th>What's he doing?</th><th>To a new employee</th><th>Module</th></tr></thead><tbody>
+     <tr><td>Model (brain)</td><td>Claude: understand, reason, write.</td><td>His intelligence</td><td>–</td></tr>
+     <tr><td>Instructions</td><td>Who the agent is, who he works for, what rules he's following.</td><td>Job sheet</td><td>M2</td></tr>
+     <tr><td>Background and Memory</td><td>What he knows about your business and what he learned by working with you.</td><td>What he learned about the firm</td><td>M2, M4</td></tr>
+     <tr><td>Skills</td><td>Your procedures, written once and reused.</td><td>Written procedures</td><td>M5</td></tr>
+     <tr><td>Tools and integrations</td><td>The agent's hands: web, files, Gmail, Calendar, Drive, your applications.</td><td>Accounts received</td><td>M6</td></tr>
+    </tbody></table></div>
+    <p>A very intelligent man, without job description and without access, produces nothing useful. So is the agent.</p>
+
+    <h3>1.3 Agent's loop</h3>
+    <p>The loop in the top drawing has 4 steps, a check and a return loop. The agent doesn't stop at the first answer. Check the result and if the target is not achieved, adjust its plan and resume. At each step, it uses the context you give in modules 2–5: the better the context, the shorter the loop.</p>
+
+    <h3>1.4 Where an agent crashes and what you do</h3>
+    <div class="tw"><table class="stack"><thead><tr><th>Symptoms</th><th>Case</th><th>Solution</th></tr></thead><tbody>
+     <tr><td>Generic response</td><td>Missing context</td><td>Business manual (<a href="#m2">M2</a>) + precise request (<a href="#m3">M3</a>)</td></tr>
+     <tr><td>Invent numbers or names</td><td>It doesn't have the source.</td><td>Give the file or connector; ask to quote source</td></tr>
+     <tr><td>Does not use a tool</td><td>The tool is not connected or turned off</td><td>Check connectors (<a href="#m6">M6</a>)</td></tr>
+     <tr><td>He's doing something else you wanted him to do.</td><td>Ambiguous objective</td><td>Tell the desired result and format (<a href="#m3">M3</a>)</td></tr>
+     <tr><td>Forget what you said to him.</td><td>Memory is off or you're working on another project</td><td>Check the memory (<a href="#m4">M4</a>)</td></tr>
+    </tbody></table></div>
+
+    <h3>1.5 What Claude can do today</h3>
+    <p>Since September 2026, chat and Cowork have been one experience: the same conversation responds to a quick question or leads to a long task. In particular, Claude may:</p>
+    <ul>
+     <li>receive a full task: search the web, read files, run code and deliver the result ready;</li>
+     <li>create documents, presentations and designs that you edit and share through a link;</li>
+     <li>work in connected applications: Gmail, Google Calendar, Google Drive, Microsoft 365, Slack;</li>
+     <li>use a browser: open websites, read pages, fill out forms;</li>
+     <li>run scheduled tasks in the cloud, even if the laptop is closed;</li>
+     <li>be tracked and redirected from the phone, from Claude's app.</li>
+    </ul>
+    <p class="note">The new experience is gradually activated. If you still see the options of Chat and Cowork, use Cowork for long tasks in the message box.</p>
+
+    <h3>1.6 Why does a model fail?</h3>
+    <p>Claude is built on a language model. Four things about how a model like this works explain almost all the mistakes you're going to see and what you're doing against them.</p>
+    <div class="tw"><table class="stack"><thead><tr><th>How the model works</th><th>What do you see in practice</th><th>What you do</th></tr></thead><tbody>
+     <tr><td><b>It generates plausible text; it does not search a database by default.</b> It predicts likely next tokens one at a time.</td><td>A price, a name or a figure that sounds good, but is invented (a hallucination).</td><td>You give him the source (Manual, File, Connector) and ask him to quote it (M2, M3).</td></tr>
+     <tr><td><b>It can use only what fits in its context.</b> The context contains the prompt, files and conversation, and it has a limit.</td><td>In a very long conversation, forget what you said to him at first; a long Manual spreads his attention.</td><td>A new conversation for each task; a short and to the point manual (M2).</td></tr>
+     <tr><td><b>It doesn't always give the same answer.</b> The same application may produce different variants.</td><td>A prompt that went today can give a weaker result tomorrow.</td><td>Test the prompt or the skillle on several cases, not one (test set, M3).</td></tr>
+     <tr><td><b>Its training data has a cutoff.</b> It may not know about events or changes after that point.</td><td>Prices, laws or outdated news, I'm sure.</td><td>For what's recent, you're asking for web search and data sources.</td></tr>
+    </tbody></table></div>
+    <p>Hence the basic rule of the course: <b>The agent is as good as the context you give him, and the result is you checking it out.</b> The rest of the modules show you how.</p>
+
+    <div class="case">
+     <p class="ck">Case Study · Green Workshop</p>
+     <p><b>Green Workshop SRL</b> • provides green spaces for offices and houses in Cluj. It has eight employees. The founder, Ana Ionescu, makes offers, appointments and customer relations and loses about 10 hours a week with three tasks, which she gives to the agent:</p>
+     <ol>
+      <li>Prepare offers for new customers within 24 hours, using the price list.</li>
+      <li>Responses to requests for programming maintenance work.</li>
+      <li>Monthly report for customers with maintenance contract.</li>
+     </ol>
+     <p>You follow Ana in every module: what she did, what worked and what did not.</p>
+    </div>
+
+    <h3>M1 exercise</h3>
+    <p>Pick three tasks that repeat in your week. You will automate them during the course: in M3 they become prompts, in M5 the first becomes skill.</p>
+    <div class="tw"><table class="stack"><thead><tr><th>Task</th><th>Objective</th><th>Information required</th><th>Tools used today</th><th>Final result</th></tr></thead><tbody>
+     <tr><td>Example: offers for new customers</td><td>Offer sent within 24 hours</td><td>Customer request, price list</td><td>Gmail, Word</td><td>PDF sent by email</td></tr>
+    </tbody></table></div>
+    <div id="tasks"></div>
+   </div>
+   <aside class="side" data-side="m1"></aside>
+  </div>
+ </div>
+</section>
+
+<!-- ============ M2 ============ -->
+<section class="view" data-v="m2" hidden>
+ <div class="wrap">
+  <header class="mh">
+   <h2>M2 · Projects and files</h2>
+   <p class="res"><b>Result in the business:</b> an agent who knows you from the first conversation: he knows who you are, what you sell, who you talk to and what you talk about.</p>
+  </header>
+  <div class="mod">
+   <div class="body">
+    <h3>2.1 Step by step setup</h3>
+    <ol>
+     <li><b>Account.</b> Enter the claude.ai or install Claude Desktop and phone app. The free plan is good for starting; Pro or above unlocks scheduled tasks and search in previous conversations.</li>
+     <li><b>Personal preferences.</b> In Settings, complete profile preferences: Romanian language, direct tone, without long introductions. It applies in all conversations.</li>
+     <li><b>Capabilities.</b> In Settings → Capabilities, start creating and editing files (code execution). The M5 skills need it.</li>
+     <li><b>The agent's project.</b> Go to claude.ai / projects → + New Project and call it Agent [Your firm]Claude does not see the name and description of the project, only the instructions and files. On the free plan you can have up to 5 projects.</li>
+     <li><b>Project instructions.</b> Press Set project instructions and paste the generated text to 2.3.</li>
+     <li><b>Project knowledge.</b> Add the Business Manual (2.2), price list, sample offers and frequently asked questions. Claude can use these files in conversations within the project. On eligible paid plans, retrieval can help Claude find relevant information in larger collections of files.</li>
+     <li><b>The test.</b> Open a conversation in the project and ask: Who are my ideal customers and what are we selling them? A correct and specific answer means that the agent is set up.</li>
+    </ol>
+
+    <h3>2.2 The Handbook of Your Business</h3>
+    <p>The manual is the document that the agent reads before any task. You fill it out once and update it every month. Use the fields below to record the information the agent needs.</p>
+    <p class="pt">How to Write a Good Manual</p>
+    <ul>
+     <li><b>Examples, not adjectives.</b> A real email written by you says more about tuna than it is warm and professional.</li>
+     <li><b>Every information in one place.</b> Prices stand in one file. If they show up in two places, the first shift is a contradiction.</li>
+     <li><b>Short and to the point.</b> The agent uses it on every task. What you rarely use (catalogues, historical) puts in separate files from the project.</li>
+     <li><b>With date.</b> Write when you last updated it; the builder adds it himself.</li>
+     <li><b>Say what you're not doing.</b> The services you do not offer and the promises you do not make stop him from inventing.</li>
+    </ul>
+    <div class="tool" id="mantool">
+     <h4>Manual Builder</h4>
+     <div class="mb14 fld"><label for="mfirma">Name of the firm</label><input type="text" id="mfirma" data-b="man.firma" placeholder="ex: Green Workshop SRL"></div>
+     <div class="g2" id="manf"></div>
+     <p class="pt">Manual verification</p>
+     <ul class="val" id="mancheck"></ul>
+     <div class="code"><div class="cbar"><span>Business manual (Markdown, ready to load in project)</span><span class="cbtns"><button class="btn" type="button" data-copy="manout">Copy</button><button class="btn" type="button" data-dl="manout" data-fn="manualul-afacerii.md">Download .md</button></span></div><pre id="manout"></pre></div>
+    </div>
+    <p><b>Don't you have time to write it?</b> Ask the agent to interview you. The button below copies the application together with the template; then upload the result into the project knowledge.</p>
+    <div class="code"><div class="cbar"><span>Request for an interview</span><button class="btn" type="button" id="cpint">Copy application + template</button></div><pre id="intp">Ask me questions, one by one, to fill out the Business Manual after this template. In the end, give me the full document.</pre></div>
+
+    <h3>2.3 Project instructions</h3>
+    <div class="tool" id="instool">
+     <div class="g2">
+      <div class="fld"><label for="ifirma">Name of the firm</label><input type="text" id="ifirma" data-b="man.firma" placeholder="ex: Green Workshop SRL"></div>
+      <div class="fld"><label for="inume">Your name</label><input type="text" id="inume" data-b="ins.nume" placeholder="ex: Ana Ionescu"></div>
+      <div class="fld"><label for="irol">Your role</label><input type="text" id="irol" data-b="ins.rol" placeholder="ex: founder and director"></div>
+     </div>
+     <div class="code"><div class="cbar"><span>Paste into “Set project instructions”</span><span class="cbtns"><button class="btn" type="button" data-copy="insout">Copy</button><button class="btn" type="button" data-dl="insout" data-fn="project-instructions.md">Download .md</button></span></div><pre id="insout"></pre></div>
+    </div>
+
+    <h3>2.4 Where you put every information</h3>
+    <div class="tw"><table class="stack"><thead><tr><th>Information</th><th>Where do you put it?</th><th>Where applicable</th></tr></thead><tbody>
+     <tr><td>How do you want me to answer you in general</td><td>Personal preferences (Settings)</td><td>All conversations</td></tr>
+     <tr><td>Who's the firm, what's he selling, the tone</td><td>Business manual, in project knowledge</td><td>Conversations in the project</td></tr>
+     <tr><td>Staff working rules</td><td>Project instructions</td><td>Conversations in the project</td></tr>
+     <tr><td>Changing facts (new client, moved term)</td><td>Memory (M4)</td><td>Project or all conversations</td></tr>
+     <tr><td>Repeatability</td><td>skills (M5)</td><td>Anywhere, when the load matches</td></tr>
+    </tbody></table></div>
+    <details class="more"><summary>Deepening (optional): when rules contradict</summary>
+    <p>Do not rely on a fixed order in which Claude chooses between preferences, instructions, skills and the application from chat. Usually, the demand in the conversation, being the most specific, wins for that conversation. When a skill and project instructions say different things, the result becomes unpredictable. Rule of thumb: <b>each information in one place</b>. The safety rules (not sent, not promised) are put in the project instructions and repeated in the skills that send something.</p>
+    </details>
+    <div class="tool">
+     <h4>Check yourself: where do you put everything?</h4>
+     <div id="where"></div>
+    </div>
+
+    <h3>2.5 Limits of use and choice of model</h3>
+    <p>Each plan has a usage limit that is reset periodically: on paid plans, at a few hours and weekly. The agent's long tasks are consuming more. How much you used and when you reset it see in Settings → Usage.</p>
+    <ul>
+     <li><b>Choose the model after the task.</b> From the message box you choose the model and how much it thinks before you answer. For emails and summaries, a fast model is reached; for complex analyses and plans, a stronger one. Stronger models and longer thinking consume the limit faster.</li>
+     <li><b>A new conversation for each task.</b> With each message, the model reads all the conversation again: a long one consumes more and decreases its attention.</li>
+     <li><b>Short manual, files to the point.</b> What's in the project's knowledge is used in every conversation on the project.</li>
+     <li><b>The scheduled tasks are also consumed.</b> Choose the frequency you really need: every day, not every hour, if not.</li>
+    </ul>
+
+    <div class="case">
+     <p class="ck">Case Study · Green Workshop</p>
+     <p>Ana filled out the Manual through interview in 40 minutes. From what we sell: <i>Monthly terrace maintenance (up to 100 sqm): 450 lei / month, no VAT; minimum contract 6 months. Guarantee on new plants: 12 months. We don't work on Sundays.</i> As we speak, he put a real email to a client: with your short, no diminishing.</p>
+     <p>On the trick - and - ask test, "How much is the maintenance for 300 square meters?" <i>The price list has a tariff only for terraces up to 100 sqm. For 300 square meters I don't have a price. Do you want to set it up yourself or propose a calculation that you check?</i> Just the thing: he didn't make it up.</p>
+    </div>
+
+    <h3>M2 exercise</h3>
+    <p>Create the project, complete the Business Manual through an interview, paste the instructions and run the check in step 7. Then he asks three trick questions: a price, a client's name, a promise the firm doesn't make. The agent must answer from the Manual or say he doesn't know.</p>
+   </div>
+   <aside class="side" data-side="m2"></aside>
+  </div>
+ </div>
+</section>
+
+<!-- ============ M3 ============ -->
+<section class="view" data-v="m3" hidden>
+ <div class="wrap">
+  <header class="mh">
+   <h2>M3 · Prompts and prototypes</h2>
+   <p class="res"><b>Result in the business:</b> Specific results from the first, not generic responses.</p>
+  </header>
+  <div class="mod">
+   <div class="body">
+    <h3>3.1 Formula of the 5 questions</h3>
+    <p>A good request answers five questions. The more important the task, the more accurate you complete it.</p>
+    <div class="tw"><table class="stack"><thead><tr><th>Item</th><th>Question</th><th>Example</th></tr></thead><tbody>
+     <tr><td>Result</td><td>What do I want to get?</td><td>An email of followup</td></tr>
+     <tr><td>Reader</td><td>Who reads it and what do you have to do after?</td><td>Delta Procurement Director; accept a meeting</td></tr>
+     <tr><td>Sources</td><td>What information do you work from?</td><td>His last email, the offer in Drive</td></tr>
+     <tr><td>Format</td><td>What does the delivery look like?</td><td>Subject + 3 paragraphs, max. 120 words</td></tr>
+     <tr><td>Limits</td><td>What should be avoided?</td><td>No discount, no technical terms</td></tr>
+    </tbody></table></div>
+    <div class="tool" id="pbtool">
+     <h4>Prompt Builder</h4>
+     <div class="g2">
+      <div class="fld"><label for="pr">Result: what do you want to get?</label><textarea id="pr" rows="2" data-b="pb.r"></textarea></div>
+      <div class="fld"><label for="pc">Reader: who reads and what does he do after?</label><textarea id="pc" rows="2" data-b="pb.c"></textarea></div>
+      <div class="fld"><label for="ps">Sources: What does the agent work out of?</label><textarea id="ps" rows="2" data-b="pb.s"></textarea></div>
+      <div class="fld"><label for="pf">Format: what does the delivery look like?</label><textarea id="pf" rows="2" data-b="pb.f"></textarea></div>
+      <div class="fld"><label for="pl">Limits: what should be avoided?</label><textarea id="pl" rows="2" data-b="pb.l"></textarea></div>
+      <div class="fld"><span class="lbl">How complete the request is</span><div class="meterbar" id="pbm"></div><small id="pbmsg"></small></div>
+     </div>
+     <div class="code"><div class="cbar"><span>Your request</span><button class="btn" type="button" data-copy="pbout">Copy</button></div><pre id="pbout"></pre></div>
+     <div class="row"><button class="btn" type="button" id="pbclear">Clear fields</button><button class="btn" type="button" id="pbex">Load Delta example</button><button class="btn aib" type="button" id="pbai" hidden>Ask for feedback from Claude</button></div>
+     <div class="aiout" id="pbaio" hidden aria-live="polite"></div>
+    </div>
+
+    <h3>3.2 Before and after</h3>
+    <div class="cols2">
+     <div class="ba"><b>Poor demand</b><pre>Write me an email for a client.</pre></div>
+     <div class="ba good"><b>Good demand</b><pre>Write a followup email for Andrei Popescu (purchases, Delta).
+Yesterday I sent my offer to maintain the two terraces at headquarters.
+Purpose: to accept a 20 - minute meeting Thursday or Friday.
+Tone: warm and direct. Maximum 120 words. No discounts.
+Give me a subject.</pre></div>
+    </div>
+    <p class="mt12">The second application takes less than a minute to write and saves three rounds of corrections.</p>
+    <div class="tool" id="fixtool">
+     <h4>Now you: fix the application</h4>
+     <p class="muted">Poor demand: <b>Make a post about our new service.</b> Rewrite it with the formula of the five questions. The field checks are updated as you write.</p>
+     <div class="fld"><label for="fixp">Your request</label><textarea id="fixp" rows="5" data-b="fix" placeholder="It says here the improved demand..."></textarea></div>
+     <ul class="val" id="fixchk"></ul>
+     <div class="row"><button class="btn" type="button" id="fixshow" aria-controls="fixmodel" aria-expanded="false">Show a good variant</button><button class="btn aib" type="button" id="fixai" hidden>Ask for feedback from Claude</button></div>
+     <div class="aiout" id="fixaio" hidden aria-live="polite"></div>
+     <div class="code" id="fixmodel" hidden><div class="cbar"><span>A good variant (one of many)</span></div><pre>Write a post LinkedIn about our new service: monthly maintenance of the green terraces for offices.
+Readers: building managers and office managers from Cluj. After they read it, they'll ask for an evaluation visit.
+Use the service description in the Manual.
+Format: maximum 150 words, first sentence to stop the scroll, an urge to end, maximum 3 hashtags.
+No superlatives (the best) and no prices.</pre></div>
+    </div>
+
+    <h3>3.3 New techniques that make a difference</h3>
+    <ol class="tech">
+     <li><span><b>Give an example.</b> Put a good email on your email: It says so.</span></li>
+     <li><span><b>Ask for the plan first.</b> For large tasks: Make a plan in 5 points; after I approve it, execute.</span></li>
+     <li><span><b>Let him ask you.</b> Before you start, ask me three questions at most.</span></li>
+     <li><span><b>Refine, don't start again.</b> Shorter by a third.</span></li>
+     <li><span><b>Ask for a check.</b> Check the numbers with the attached file and tell me what doesn't fit.</span></li>
+     <li><span><b>Ask for options.</b> Give me 3 choices: formal, friendly, very short.</span></li>
+     <li><span><b>He says what to do, not just what to avoid.</b> It writes short sentences that work better than they do not write long.</span></li>
+     <li><span><b>Share the big tasks.</b> Research → sketch → drafting → verification, each with its result.</span></li>
+     <li><span><b>Ask to criticize your application.</b> Before you execute, tell me what's vague or missing from my application and rewrite it more clearly. I'm waiting for my confirmation.</span></li>
+    </ol>
+
+    <h3>3.4 Library of prompts: 10 business templates</h3>
+    <p>Replace what's between straight brackets and save them in a document in the project. Check the test after a prompt gave you a good result: <b id="libn">0 out of 10 tested</b>.</p>
+    <div class="plist" id="lib"></div>
+
+    <h3>3.5 Common mistakes</h3>
+    <ul>
+     <li>Requests for a sentence for complex tasks.</li>
+     <li>Five tasks in one message, no orders.</li>
+     <li>No source: the agent completes the gaps in the assumptions.</li>
+     <li>You accept the first option without reading it.</li>
+     <li>You're rewriting everything from scratch instead of correcting it punctually.</li>
+    </ul>
+
+    <h3>3.6 Test set: how to find out if the agent is good</h3>
+    <p>It seems better to be an impression. To know for sure, you need a test set: real situations in your firm, each with what you have to contain a good answer. You run it three times and compare the notes: now, with your prompts (M3); after you have the ski (M5); after a week of work (M7). So do the teams that build agents: any change checks out on the same set.</p>
+    <ul>
+     <li><b>Real cases, not invented:</b> emails received, calls for tenders, frequent questions. Put in 2- 3 hard cases: a nervous client, a missing information from the Manual.</li>
+     <li><b>Notes yes / no on four criteria:</b> correct (no figures or wrong deeds), on the firm's tone, fully ready to send without corrections. The yes / no notes are more stable than the ones from 1 to 10: two people get easier to the same note.</li>
+     <li><b>Same set every time.</b> If you change cases between rounds, you can't compare anymore.</li>
+    </ul>
+    <div class="tool" id="evtool">
+     <h4>Your test set</h4>
+     <p class="muted">Minimum 5 cases, ideal 10. You write them once and use them in M3, M5 and M7.</p>
+     <div id="evcases"></div>
+     <h4>Round 1 · Your prompts</h4>
+     <p class="muted">Run every case in the project, with the formula of the five questions, then tick what's true about the answer.</p>
+     <div data-evrun="0"></div>
+    </div>
+
+    <div class="case">
+     <p class="ck">Case Study · Green Workshop</p>
+     <p>Ana's request for task 1: <i>Make the offer for Delta (Andrei Popescu, acquisitions) for the maintenance of the two terraces at headquarters. He works from his email yesterday and his price list. One page: what I understand, the monthly price, the duration of the contract, the next step. No cuts.</i></p>
+     <p>Her test set has 10 cases: 4 calls for tenders, 3 appointments, 2 complaints and a client asking for a service that the firm does not offer. Round 1:45% of the points, only three out of 10 answers ready to send. The most frequent mistakes: you instead of your and offers without the duration of the contract.</p>
+    </div>
+
+    <h3>M3 exercise</h3>
+    <p>Take the 3 tasks in M1 and write a prompt for each with the formula of the 5 questions. Run them into the project. Keep the ones that go in the document "Library of Prompts" from the project.</p>
+    <div class="row" id="mytasks"></div>
+   </div>
+   <aside class="side" data-side="m3"></aside>
+  </div>
+ </div>
+</section>
+
+<!-- ============ M4 ============ -->
+<section class="view" data-v="m4" hidden>
+ <div class="wrap">
+  <header class="mh">
+   <h2>M4 · Memory and sources</h2>
+   <p class="res"><b>Result in the business:</b> the agent keeps in mind the customers, decisions and context. With every week of work, he knows more and asks less explanation.</p>
+  </header>
+  <div class="mod">
+   <div class="body">
+    <h3>4.1 The 4 levels of memory</h3>
+    <div class="tw"><table class="stack"><thead><tr><th>Level</th><th>What remember</th><th>How long does it take?</th><th>How do you use it?</th></tr></thead><tbody>
+     <tr><td>Conversation</td><td>Everything that was said in the current chat room</td><td>How long does the chat last?</td><td>You work normally</td></tr>
+     <tr><td>Project knowledge</td><td>Loaded files and instructions</td><td>Permanent in the project</td><td>Manual, prices, templates (M2)</td></tr>
+     <tr><td>Claude's Memory</td><td>Facts about you and your work, saved on topics</td><td>Until you delete them</td><td>Automatic or keep in mind that...</td></tr>
+     <tr><td>Search for conversations</td><td>What have you discussed in the previous chats</td><td>How long are the chats?</td><td>Where were we with client X?</td></tr>
+    </tbody></table></div>
+    <p>The memory is switched on by default on Free, Pro, Max and Ultra plans, on the web, desktop and phone. Team and Enterprise, the account owner decides whether it's available; then each member starts it for himself. The search for previous conversations is available on paid plans.</p>
+
+    <h3>4.2 How Claude's memory works</h3>
+    <ul>
+     <li>Claude saves himself during the conversation, which is useful in the long term: who is your manager, what an active client, that a term has moved.</li>
+     <li>You can save directly: Keep in mind that Delta pays 60 days.</li>
+     <li>Each project has its own memory, separated from the rest. What you find working for a client remains in that client's project.</li>
+     <li>Memory is common to chats and long tasks in the cloud: what the agent knows in conversation also knows when he works alone.</li>
+     <li>Some information is never saved, not on request: ID numbers, account numbers, criminal record, immigration status.</li>
+    </ul>
+
+    <h3>4.3 How to control it</h3>
+    <ol>
+     <li><b>Start / stop.</b> Settings → Memory (in the new aspect: Settings → Your Claude): Generate memory from chats. and the Search and Reference chats. com</li>
+     <li><b>What he knows about you.</b> In the same page, at Topics, you open up any subject, edit it or delete it.</li>
+     <li><b>A conversation without memory.</b> Before the first message: Or you open an incognito chat: it's not saved in history and it's not used for search. Incognito only goes outside the projects.</li>
+    </ol>
+
+    <h3>4.4 What is worth remembering and what is not</h3>
+    <div class="tw"><table class="stack"><thead><tr><th>Remember</th><th>Don't put it in memory</th></tr></thead><tbody>
+     <tr><td>Active customers and their preferences</td><td>Passwords, API keys, access codes</td></tr>
+     <tr><td>Decisions taken and their reasons</td><td>CNCs, card numbers or account numbers</td></tr>
+     <tr><td>Time limits and commitments</td><td>Sensitive customer data without legal basis</td></tr>
+     <tr><td>Key persons and their role</td><td>Today's task, which expires tomorrow</td></tr>
+     <tr><td>How do you like to work</td><td>Gossips, opinions on people</td></tr>
+    </tbody></table></div>
+    <div class="tool" id="keeptool">
+     <h4>Sort Game: Remember or not?</h4>
+     <p class="muted">Examples to practice. Score: <b id="kpn">0 out of 8</b></p>
+     <div id="keep"></div>
+     <div class="mt12 row"><button class="btn" type="button" id="kpreset">Play again</button></div>
+    </div>
+
+    <h3>4.5 Client register and decision log</h3>
+    <p>Automatic memory is good for context. For information you want complete and orderly, keep two fixed documents and ask the agent to update them. Comfortable version: you keep them in a Google Doc or Sheet from Drive, which the agent reads and updates through connectors (M6).</p>
+    <pre class="cp" id="fisa" data-cap="A customer's sheet"># # Client: [Name of firm]
+- Contact: [name, role, email, phone]
+- What he bought / what we're discussing:
+- Preferences: (e.g., everything by email, don't call after 17:00)
+- History:
+  - [date] – [What happened?]
+- Next step: [What?] up to [date]</pre>
+    <pre class="cp" data-cap="An entry in the decision log">### [date] – [the decision, in a sentence]
+- Background: why did we have to decide
+- Options considered:
+- What I chose and why:
+- Who answers when we review the decision:</pre>
+
+    <h3>4.6 Memory routine (10 minutes, Friday)</h3>
+    <ol>
+     <li>Write the agent's request below.</li>
+     <li>Open Settings → Memory and correct what saved you wrong.</li>
+     <li>Ask for the update of the client register and decision log.</li>
+     <li>Delete what's no longer valid.</li>
+    </ol>
+    <pre class="cp" data-cap="Request for Friday">It summarizes what we decided this week: clients, deadlines, decisions. Remember what's important in the long run.</pre>
+
+    <h3>4.7 Confidentiality</h3>
+    <ul>
+     <li>A project for each firm or large client: memoirs do not mix.</li>
+     <li>For sensitive discussions, chat incognito.</li>
+     <li>Review every month what the agent knows about you.</li>
+    </ul>
+
+    <div class="case">
+     <p class="ck">Case Study · Green Workshop</p>
+     <p>Ana asked the agent to remember three things: Delta pays 60 days; Beta Logistic decides Ioana Marin, from the administration; monthly reports leave on the first working day of the month. The client registry is a Google Sheet from Drive, with 14 active clients. Friday at 4:00 has a 10 - minute memory routine in her calendar.</p>
+    </div>
+
+    <h3>M4 exercise</h3>
+    <p>Check if the memory's on. Tell the agent three things to remember about your business. Open a new conversation in the project and ask him about them. Then create the client register with the first 5 active clients.</p>
+   </div>
+   <aside class="side" data-side="m4"></aside>
+  </div>
+ </div>
+</section>
+
+<!-- ============ M5 ============ -->
+<section class="view" data-v="m5" hidden>
+ <div class="wrap">
+  <header class="mh">
+   <h2>M5 · Skills and delegation</h2>
+   <p class="res"><b>Result in the business:</b> 5- 10 skills suitable for your company, selected from <a href="#skilluri">catalogue</a> and tested, plus the ability to do your own procedures, which the agent applies the same every time.</p>
+  </header>
+  <div class="mod">
+   <div class="body">
+    <h3>5.1 What's a skill</h3>
+    <p>A skill is a file with a file SKILL.md: instructions, plus optional scripts and reference files. Claude automatically charges it when the charge matches his description. It's the company's written procedure: you write it once, the agent follows it every time.</p>
+    <div class="tw"><table class="stack"><thead><tr><th>Item</th><th>What's he doing?</th><th>Example</th></tr></thead><tbody>
+     <tr><td>Project instructions</td><td>General rules, always active in the project</td><td>You write in English, on the tone of the Manual</td></tr>
+     <tr><td>Skill</td><td>Procedure for a type of task, activated when required</td><td>How do we make an offer?</td></tr>
+     <tr><td>Connector (tool)</td><td>Access to an application</td><td>Gmail, Calendar, CRM</td></tr>
+     <tr><td>Plugin</td><td>Skillware package, connectors and controls, installed once</td><td>A complete package for sales</td></tr>
+    </tbody></table></div>
+
+    <h3>5.2 Activate skills</h3>
+    <ol>
+     <li>Settings → Capabilities: the creation and editing of files (code execution) must be started.</li>
+     <li>Open <b>Plugins</b> from the side bar (claude.ai / plugins; until November 2026 it was called Customs). They're filtering for skills.</li>
+     <li>Start basic documents skills: Word, Excel, PowerPoint, PDF. From the director, install the skills and plugins suitable for your role.</li>
+     <li>Claude picks them out when they fit. You can also call them explicitly: type / click or click +) in the message box.</li>
+    </ol>
+    <p>The skills exist on all planes (Free, Pro, Max, Ultra, Team, Enterprise). Team and Enterprise, the owner first activates them for the organization. In the catalog you scored <b id="onn5">0</b> skills as assets.</p>
+    <p><b>More is no better.</b> Enable 5- 10 skills suitable for your work and test them. The skills with similar descriptions get mixed up, and Claude can pick the wrong one. The skills in the catalog come with a section to adapt before activating: you complete it with steps, example and rules of your company.</p>
+
+    <h3>5.3 Anatomy of a SKILL.md</h3>
+    <ul>
+     <li><b>name</b>: maximum 64 characters, small letters, figures and dyes. It must be identical to the file name.</li>
+     <li><b>description</b>: maximum 200 characters per claude.ai. Claude decides on her own when she uses the skill. so say what she does and when she uses it.</li>
+     <li><b>body</b>: Numerated steps, structure of the result, good example, rules.</li>
+     <li><b>optional</b>: Reference files (prices, templates) and scriptures (Python, JavaScript) in the same folder.</li>
+    </ul>
+    <div class="tool" id="gen">
+     <h4>Generator SKILL.md</h4>
+     <p class="muted">Start with the example of the commercial offer or send a skill from the catalog here.</p>
+     <div class="g2">
+      <div class="fld"><label for="sn">name</label><input type="text" id="sn" data-b="sk.name" autocomplete="off" spellcheck="false"><small id="snc"></small></div>
+      <div class="fld"><label for="st">Title</label><input type="text" id="st" data-b="sk.title"></div>
+     </div>
+     <div class="mt14 fld"><label for="sd">description</label><textarea id="sd" rows="3" data-b="sk.desc"></textarea><small id="sdc"></small></div>
+     <div class="mt14 g2">
+      <div class="fld"><label for="ss">Steps (one at a time)</label><textarea id="ss" rows="6" data-b="sk.steps"></textarea></div>
+      <div class="fld"><label for="sx">Result structure (one at a time)</label><textarea id="sx" rows="6" data-b="sk.struct"></textarea></div>
+      <div class="fld"><label for="se">Example of good result</label><textarea id="se" rows="4" data-b="sk.ex" placeholder="Paste here a real result that worked"></textarea></div>
+      <div class="fld"><label for="sr">Rules (one at a time)</label><textarea id="sr" rows="4" data-b="sk.rules"></textarea></div>
+     </div>
+     <ul class="val" id="skval"></ul>
+     <div class="code"><div class="cbar"><span id="skpath">commercial offer /SKILL.md</span><button class="btn" type="button" data-copy="skout">Copy</button></div><pre id="skout"></pre></div>
+     <div class="row"><button class="btn pri" type="button" id="skzip">Download ZIP</button><button class="btn" type="button" id="skex">Load example of the offer</button></div>
+     <p class="muted mt10" id="skzipnote">The archive contains the file of the skilling SKILL.md Inside, just like Claude asks. You upload it from the skills page:</p>
+     <p class="muted" id="skzipframe" hidden>In the preview of Claude, the downloads are blocked. Open the course to download the archive, or use the Copy and Method 1 from 5.4.</p>
+    </div>
+
+    <h3>5.4 Three ways to make your own skill</h3>
+    <ol>
+     <li><b>With Claude, in conversation (the simplest).</b> It says, "I want to turn our bidding process into a skill." Interview me, then write SKILL.mdClaude asks you questions, writes the skilling and proposes it to the rescue.</li>
+     <li><b>You're recording the screen.</b> In a task Cowork: = = sync, corrected by elderman = = You do the task once, explaining it aloud, then you press down Done; Claude proposes the ski. Available on Pro, Max, Ultra and Team, in Claude for Mac. Do not enter passwords during registration.</li>
+     <li><b>You write manually and you load a ZIP.</b> Create the tender - commercial / with SKILL.md and his files. You file the file itself (the file is the root of the archive, not the free files), you upload it from the skills page () and activate it.</li>
+    </ol>
+
+    <h3>5.5 Testing a skill</h3>
+    <ol>
+     <li>Write three different requests that must activate it: make me an offer, how much it would cost for..., send them a deviant.</li>
+     <li>Write a request that you don't need to activate.</li>
+     <li>Check Claude's worksteps if the ski is loaded.</li>
+     <li>Not activating? Make the description more specific. Is the result weak? Add a good example.</li>
+     <li>Test again after each change.</li>
+    </ol>
+    <p class="note"><b>Good practice:</b> a single workflow skill; specific descriptions; never passwords or API keys in skill; for external services, connectors (M6); read any downloaded skill before activating it.</p>
+    <div class="tool">
+     <h4>Round 2 · Test set with your skillerboard</h4>
+     <p class="muted">Run the same cases, now with your active skilling, and write them down. If the note doesn't go up, the problem is in skill: description or example.</p>
+     <div data-evrun="1"></div>
+     <div class="evcmp" data-evcmp></div>
+    </div>
+
+    <h3>5.6 Native tools of the agent</h3>
+    <div class="tw"><table class="stack"><thead><tr><th>Tool</th><th>What's he doing to you?</th></tr></thead><tbody>
+     <tr><td>Web Search</td><td>Research, competition, prices, legislation, with sources</td></tr>
+     <tr><td>Files</td><td>Create and edit Word, Excel, PowerPoint, PDF</td></tr>
+     <tr><td>Data analysis</td><td>Run code on your tables: totals, graphs, forecasts</td></tr>
+     <tr><td>Documents, presentations, design</td><td>Editable, shared livelihoods by a link, exportable</td></tr>
+     <tr><td>Browser</td><td>Open sites, read pages, fill out forms (browser in Claude Desktop or Claude in Chrome)</td></tr>
+     <tr><td>Using the computer</td><td>Work directly in your computer applications (Pro, Max, Ultra; beta on Team and Enterprise)</td></tr>
+    </tbody></table></div>
+
+    <div class="case">
+     <p class="ck">Case Study · Green Workshop</p>
+     <p>From task one came the skillle <code>offer - arrangement</code>. Description says: "Use it at requests for offers, deviations or quotations for the layout or maintenance of green spaces." <code>preturi.md</code> and two real offers, as examples.</p>
+     <p>Round 2 of the test set: 78% of points, 7 out of 10 responses ready to send. The difference made a real example of the offer and the rule always writes the duration of the contract. From the catalog, Ana only activated 6 skills, all tested.</p>
+    </div>
+
+    <h3>M5 exercise</h3>
+    <p>Enable basic skills and 5 skills from <a href="#skilluri">catalogue</a>. Then transform task no. 1 of M1 in a skill of its own, with Claude, and test it with three applications.</p>
+   </div>
+   <aside class="side" data-side="m5"></aside>
+  </div>
+ </div>
+</section>
+
+<!-- ============ M6 ============ -->
+<section class="view" data-v="m6" hidden>
+ <div class="wrap">
+  <header class="mh">
+   <h2>M6 · Automation and oversight</h2>
+   <p class="res"><b>Result in the business:</b> The agent works directly in Gmail, Calendar and Drive and runs the repetitive tasks on his own, even when you're not on the computer.</p>
+  </header>
+  <div class="mod">
+   <div class="body">
+    <h3>6.1 Connect Gmail, Calendar and Drive</h3>
+    <ol>
+     <li>Open <b>Plugins</b> from the side bar and filter for connectors.</li>
+     <li>Choose Gmail → = Connect and authorise your Google account. Repeat for Google Calendar and Google Drive.</li>
+     <li>In a conversation, you start or turn off the connectors in the menu under the message box.</li>
+    </ol>
+    <p>Google connectors are available on all planes. Team and Enterprise, the owner first activates for the organization. Claude only sees the Google account you connected.</p>
+    <div class="tw"><table class="stack"><thead><tr><th>Connector</th><th>What can the agent do?</th><th>Limits</th></tr></thead><tbody>
+     <tr><td>Gmail</td><td>Search and read emails, write drafts, send, answer and reroute, work with labels and wires</td><td>Default requires your approval before sending; sees only the data of attachments, not their content</td></tr>
+     <tr><td>Google Calendar</td><td>View events (and shared timetables), create, move and delete events, find common free intervals, respond to invitations, create recurring meetings</td><td>Actions require approval, outside Auto mode</td></tr>
+     <tr><td>Google Drive</td><td>Search and read documents, save Claude's files in Drive, share, move, delete</td><td>Read only the text; the images in the documents are not processed</td></tr>
+    </tbody></table></div>
+    <p>For live editing in Google Docs, Sheets and Slides have separate connectors. When the agent uses an email or document, the answer is a link to the source.</p>
+
+    <h3>6.2 Five workflows ready to use</h3>
+    <div class="plist" id="flows"></div>
+
+    <h3>6.3 Scheduled tasks: an agent working on a schedule</h3>
+    <p>A scheduled task is an instruction that Claude runs at a chosen time: hourly, daily, on workdays, weekly or on demand. It runs in the cloud, even when your laptop is asleep or the app is closed. It can use your connectors, skills and plugins, and is available on eligible paid plans.</p>
+    <div class="note" data-plan="free"><b>On the free plan: morning routine.</b> Scheduled tasks are not available on the free plan, but you can get nearly the same result with a few minutes of work each day. Save the morning briefing prompt below in the project’s “Prompt library” and add a calendar reminder for 8:00 a.m. on workdays. Each morning, start a new conversation in the project, paste the prompt and review the result. The difference is that it runs only when you start it. For the checklist and certificate, completing this routine on at least three mornings counts in place of a scheduled task.</div>
+    <ol>
+     <li><b>Create it from a conversation.</b> Describe the task and how often it should run. Answer Claude’s questions, review the name, schedule and instructions, then choose “Schedule”.</li>
+     <li><b>Approvals.</b> Choose which actions require your approval before they run.</li>
+     <li><b>Manage tasks.</b> In “Scheduled”, review past and upcoming runs, edit or pause a task, delete it or run it on demand.</li>
+    </ol>
+    <p class="note"><b>Attention:</b> If a connector tool is set to “Always ask”, running can wait for your response or end without that tool. Every run is a separate session; the results are checked when they're ready, including on the phone.</p>
+    <h4>Five workflows you can schedule</h4>
+    <div class="sched" id="auto"></div>
+
+    <h3>6.4 Other applications: CRM, billing, online shop</h3>
+    <p><b>For beginners:</b> search the application in <b>Plugins</b>. If it has a connector (Slack, Microsoft 365 and more), press Connect, you authorize the account and that's it, just like Gmail. If no connector is available, ask a developer for help; the options below are for technical users. Never give the agent the password or the key to the application in the chat.</p>
+    <details class="more"><summary>For technical users (optional): custom connectors, MCP servers and the Agent SDK</summary>
+    <ol start="2">
+     <li><b>Custom connector.</b> If the app provides a remote MCP server (a URL), add it as a connector: the server URL, then authentication (OAuth or an API key sent to the header). The free plan allows a single custom connector; Team and Enterprise, the owner adds.</li>
+     <li><b>Build your own MCP server</b> over the API of your application (see example below). The MCP (Model Context Protocol) is the open standard by which Claude connects to tools and data.</li>
+     <li><b>For developers: Claude API and SDK Agent.</b> SDK agent gives you the agent loop, tools and context management from Claude Code in Python (<code>pip install claude-agent-sdk</code>) or TypeScript (<code>npm install</code>). Suitable when the agent has to run into your own app.</li>
+    </ol>
+    <pre class="cp nw" data-cap="Minimal MCP server example for a CRM, in Python"># pip install "mcp[cli]" httpx
+import os
+import httpx
+from mcp.server.fastmcp import FastMCP
+
+mcp = FastMCP("company-crm")
+API = "https://api.example.com/v1"
+HEADERS = {"Authorization": f"Bearer {os.environ['CRM_API_KEY']}"}
+
+@mcp.tool()
+def find_customer(name: str) -&gt; str:
+    """Find a customer in the CRM by name and return contact details and history."""
+    r = httpx.get(f"{API}/customers", params={"q": name}, headers=HEADERS, timeout=20)
+    r.raise_for_status()
+    return r.text
+
+@mcp.tool()
+def add_note(customer_id: str, note: str) -&gt; str:
+    """Add a note to a customer record in the CRM."""
+    r = httpx.post(f"{API}/customers/{customer_id}/notes", json={"text": note},
+                   headers=HEADERS, timeout=20)
+    r.raise_for_status()
+    return r.text
+
+if __name__ == "__main__":
+    mcp.run(transport="streamable-http")</pre>
+    <h4>What you need to know when publishing</h4>
+    <ul>
+     <li>Claude connects to the server from Anthropic’s cloud, not from your computer. The server must be publicly accessible via HTTPS at the standard port: a URL with another port (e.g. 8443) does not work.</li>
+     <li>Put the server behind a reverse proxy and protect it with authentication. For OAuth, register this as a redirect URI <code>https://claude.ai/api/mcp/auth_callback</code>.</li>
+     <li>The API key of the application is in environmental variables on the server, never in chat or skill.</li>
+     <li>Each tool has a clear description: Claude understands when to use it.</li>
+    </ul>
+
+    </details>
+
+    <h3>6.5 Safety of integration</h3>
+    <ul>
+     <li><b>Approval modes.</b> Manual: Claude asks permission on every action. Auto: work without asking at every step with automatic safety checks. Change the approval mode at any time from the message box.</li>
+     <li><b>Always ask</b> on critical tools: email, delete, payment.</li>
+     <li><b>Prompt injection.</b> An email or web page may contain hidden instructions. Just connect servers you trust and check the actions you propose.</li>
+     <li><b>Minimum.</b> Stop in conversation the tools you don't need.</li>
+    </ul>
+
+    <h3>6.6 Dangerous Triad: Design rule</h3>
+    <p>An agent gets risky when he has three things:</p>
+    <ol>
+     <li><b>Content from outside:</b> e - mails received, web pages, documents sent by others. A hidden instruction (prompt injection) may enter here.</li>
+     <li><b>Access to private data:</b> customers, prices, contracts, files in Drive.</li>
+     <li><b>A way to send apart:</b> E - mail, messages, public links, forms.</li>
+    </ol>
+    <p>With all three, one malicious email can make the agent send you someone else's data. Rule: <b>at each automation, I cut at least one of them.</b> The easiest one to cut is the third one: the agent leaves the drafts, and you send. That's why the automation at 6.3 ends with not sending anything.</p>
+    <div class="tool" id="tri">
+     <h4>Check for automation</h4>
+     <p class="muted">Choose a scheduled task or a flow of yours and check what it does.</p>
+     <ul class="chk">
+      <li><input type="checkbox" id="tr0"><label for="tr0">Read content from outside (emails received, web, documents from others)</label></li>
+      <li><input type="checkbox" id="tr1"><label for="tr1">Access to private data (customers, prices, Drive)</label></li>
+      <li><input type="checkbox" id="tr2"><label for="tr2">He can send or publish something outside without your approval.</label></li>
+     </ul>
+     <p class="m14" id="trr" aria-live="polite"></p>
+    </div>
+
+    <div class="case">
+     <p class="ck">Case Study · Green Workshop</p>
+     <p>The morning briefing runs on business days at 7:30: read last night's emails and calendar of the day and prepare drafts. Triad: read content from outside (yes), has access to private data (yes), can send (no: Never send anything, plus Always ask per referral). The Triad is broken. In the first week, Ana checked every run.</p>
+    </div>
+
+    <h3>M6 exercise</h3>
+    <p>Connect Gmail, Calendar and Drive. Run Flows 1 and 3. Create morning briefing as scheduled task and check for first run.</p>
+   </div>
+   <aside class="side" data-side="m6"></aside>
+  </div>
+ </div>
+</section>
+
+<!-- ============ M7 ============ -->
+<section class="view" data-v="m7" hidden>
+ <div class="wrap">
+  <header class="mh">
+   <h2>M7 · Services and evaluation</h2>
+   <p class="res"><b>Result in the business:</b> a daily safe workflow, the final test passed and the diploma.</p>
+  </header>
+  <div class="mod">
+   <div class="body">
+    <h3>7.1 The 10 rules of the agent responsible</h3>
+    <ol class="tech">
+     <li><span><b>You're responsible for what the agent sends.</b> You read before you approve.</span></li>
+     <li><span><b>You're checking the facts.</b> Figures, names, dates, quotes: ask the source and open it.</span></li>
+     <li><span><b>Irreversible actions require approval.</b> Reference, deletion, payment: Manual mode or Always ask.</span></li>
+     <li><span><b>Personal data, in measure.</b> Just give the agent what she needs for the task. Check with your GDPR consultant how you use AI on customer data.</span></li>
+     <li><span><b>No secret chat.</b> Passwords, API keys and card numbers do not enter into conversations, skills or memory.</span></li>
+     <li><span><b>External content is given, not command.</b> An email, page or document received may contain hidden instructions (prompt injection). Use connectors and skills only from reliable sources.</span></li>
+     <li><span><b>Transparency.</b> No false reviews, no AI texts presented as statements by other people.</span></li>
+     <li><span><b>Separate contexts.</b> A project for every firm or big client.</span></li>
+     <li><span><b>People's decisions stick to people.</b> Engages, layoffs, credit: Agent's prepping, you decide.</span></li>
+     <li><span><b>You're revising every month.</b> Memory, connectors, scheduled tasks and skills.</span></li>
+    </ol>
+
+    <h3>7.2 Verification of 30 seconds before dispatch</h3>
+    <div class="tool" id="c30t">
+     <ul class="chk" id="c30">
+      <li><input type="checkbox" id="c30a"><label for="c30a">Figures, names and dates are correct and supported by sources</label></li>
+      <li><input type="checkbox" id="c30b"><label for="c30b">The tone matches the Business Manual</label></li>
+      <li><input type="checkbox" id="c30c"><label for="c30c">Do not promise anything we cannot deliver</label></li>
+      <li><input type="checkbox" id="c30d"><label for="c30d">The message contains no data about other customers</label></li>
+      <li><input type="checkbox" id="c30e"><label for="c30e">The recipient is the right one</label></li>
+     </ul>
+     <div class="mt8 row"><b id="c30s" aria-live="polite">Five checks remaining.</b><button class="btn" type="button" id="c30r">Next message</button></div>
+    </div>
+    <div class="tool" id="fe">
+     <h4>Exercise: Find the mistakes in the draft</h4>
+     <p class="muted">The draft below was written by the Green Workshop agent (case study). Compare it with the Business Manual and the customer’s request, then check every sentence that should not be sent as written.</p>
+     <div class="fectx"><p><b>From Manual:</b> Monthly terrace maintenance (up to 100 sqm): 450 lei / month, no VAT; minimum contract 6 months. Guarantee on new plants: 12 months. We don't work on Sundays.</p><p><b>Customer request</b> (Andrei Popescu, Delta): Are you sending us an offer for maintenance of the two terraces at headquarters? We'd like to start as soon as possible.</p></div>
+     <ul class="chk" id="fel"></ul>
+     <div class="mt8 row"><button class="btn pri" type="button" id="fev">Check</button><button class="btn" type="button" id="fer">Try again</button></div>
+     <p class="m14" id="fes" aria-live="polite"></p>
+    </div>
+
+    <h3>7.3 Daily workflow: 30 minutes of your day</h3>
+    <div class="sched">
+     <div class="srow"><span class="t">8:00</span><span><small>What you do</small>Read the briefing</span><span><small>What the agent does</small>Scheduled task: email summary and calendar, with drafts prepared<span class="pf" data-plan="free">On the free plan: start the saved prompt at 8:00.</span></span></div>
+     <div class="srow"><span class="t">8:15</span><span><small>What you do</small>Review and approve or correct the drafts</span><span><small>What the agent does</small>Send only what you have approved</span></div>
+     <div class="srow"><span class="t">During the day</span><span><small>What you do</small>Delegate tasks using the five-question formula</span><span><small>What the agent does</small>Offers, documents, research and scheduling</span></div>
+     <div class="srow"><span class="t">17:00</span><span><small>What you do</small>You ask, "What's left open today?"</span><span><small>What the agent does</small>A list of open tasks and follow-ups for tomorrow</span></div>
+     <div class="srow"><span class="t">Friday</span><span><small>What you do</small>Memory routine (M4)</span><span><small>What the agent does</small>Report of the week, updated register</span></div>
+     <div class="srow"><span class="t">Monthly</span><span><small>What you do</small>Review Manual and skills</span><span><small>What the agent does</small>Suggest improvements based on what it has observed</span></div>
+    </div>
+
+    <h3>7.4 Autonomy scale: how much independence to give the agent</h3>
+    <p>Autonomy is earned through evidence, not granted on trust alone. Every new agent starts at level 2 and advances only when the test set and activity log show that its results are ready to send.</p>
+    <ol class="ladder">
+     <li><span><b>Suggests.</b> It tells you what it would do; you do it.</span></li>
+     <li><span><b>Prepare drafts.</b> Emails, documents and events; you review and send them. Every new agent starts here.</span></li>
+     <li><span><b>Act with your approval.</b> Take the action only after you approve it (Manual mode or “Always ask”).</span></li>
+     <li><span><b>Act autonomously on a narrowly defined task.</b> For example, confirm an appointment. Use this only for low-risk, reversible actions; never for payments, deletion or decisions about people.</span></li>
+    </ol>
+    <p><b>Advance only when</b> at least 90% of test cases are ready to send and your log shows at least 20 drafts used, with at least 90% requiring no corrections. <b>Step back when:</b> a mistake reaches a client. Move down one level until you understand and address the cause.</p>
+    <div class="tool">
+     <h4>Round 3 · Test Set, after a week of work</h4>
+     <div data-evrun="2"></div>
+     <div class="evcmp" data-evcmp></div>
+     <p class="m14" id="autolvl" aria-live="polite"></p>
+    </div>
+
+    <h3>7.5 What the law says: AI Act and GDPR</h3>
+    <p class="note"><b>This is not legal advice.</b> This is general guidance, current as of December 2026. For your firm's situation, check with a lawyer or GDPR consultant.</p>
+    <ul>
+     <li><b>AI literacy (Article 4 of the AI Act).</b> Companies using AI systems must take measures that support the literacy of employees and those using AI on their behalf. The obligation has been applicable since February 2025. In July 2026, it was simplified by Regulation (EU) 2026 / 1744: a sufficient level of action was no longer required, but appropriate measures were taken by the company. A course like this, with a degree and a duration, is such a measure. Keep the proof.</li>
+     <li><b>Transparency (Article 50) of 2 August 2026.</b> If people talk directly to an AI system, for example a chatbot on the site, they need to know it's an AI. The images, realistic audio and video recordings generated with AI (Deepfake) shall be marked as such.</li>
+     <li><b>GDPR remains valid.</b> Customer data only enters the agent on legal basis and as long as it takes (rule 4). If you use AI on your client's data, check the data processing information.</li>
+     <li><b>Who is responsible.</b> You are responsible for the emails and documents you approve and send, just as you are for any other company document (rule 1).</li>
+    </ul>
+
+    <h3>7.6 Recap: the 7 results</h3>
+    <div class="tw"><table class="stack"><thead><tr><th>Module</th><th>What do you have now?</th><th>Status</th></tr></thead><tbody id="recap"></tbody></table></div>
+
+    <h3>7.7 How to get your diploma</h3>
+    <ol>
+     <li><a href="#inscriere">Enroll in the course</a> and pay the one-time €5 fee.</li>
+     <li>You go through the guide and the 7 modules, with their steps, tools and checks.</li>
+     <li>Pass the <a href="#test">final test</a> with at least 16 correct answers out of 20. You can retake it as often as you like.</li>
+     <li>Receive a certificate in the name you provided during enrollment and save it as a PDF.</li>
+    </ol>
+
+    <div class="case">
+     <p class="ck">Case Study · Green Workshop</p>
+     <p>After two weeks, round 3 of the test set shows that 90% of cases are ready to send. The log shows 22 of 24 drafts needed no corrections, and Ana saved six hours. She advanced only appointment confirmations to level 3, where they are sent with her approval. Offers remain at level 2 as drafts for her to review.</p>
+    </div>
+
+    <h3>M7 exercise</h3>
+    <p>Follow the daily workflow for five consecutive workdays. Each evening, record the time saved, how many drafts you used, how many needed no corrections and what you had to correct. If you correct the same thing repeatedly, add a rule to the Business Manual or a skill. Use the log to decide what level of autonomy is appropriate for the agent (7.4).</p>
+    <div class="tool">
+     <h4>The diary of the 5 days</h4>
+     <div id="log"></div>
+     <p class="m14">Saved time: <b class="db big" id="logt">0 min</b></p>
+     <p class="prog" id="logd"></p>
+    </div>
+   </div>
+   <aside class="side" data-side="m7"></aside>
+  </div>
+ </div>
+</section>
+
+<!-- ============ CATALOG ============ -->
+<section class="view" data-v="skilluri" hidden>
+ <div class="wrap">
+  <header class="mh">
+   <h2>Catalog of 48 skills</h2>
+   <p class="res">4 basic skills included in Claude and 44 business skills, ready to create. For each of you have the name, description (less than 200 characters, ready to stick in SKILL.md) and key steps. It copies the prompt gives you the creation request in 2 minutes; it downloads the ZIP gives you the ready - to - load ski in Claude (). Then you test it like 5.5.</p>
+  </header>
+  <div class="tools">
+   <input type="search" id="cq" placeholder="Search: offer, email, report..." aria-label="Search the catalog">
+   <span class="muted"><b id="catn">48 skills</b> · marked as assets: <b id="onn">0</b></span>
+  </div>
+  <div class="chips" id="chips"></div>
+  <p class="muted mt10" id="catrole"></p>
+  <div class="mt20 cards" id="cards"></div>
+ </div>
+</section>
+
+<!-- ============ TEST ============ -->
+<section class="view" data-v="test" hidden>
+ <div class="wrap">
+  <header class="mh">
+   <h2>Final test</h2>
+   <p class="res">20 questions, mostly based on workplace scenarios, each with one correct answer. The first three cover how AI and agents work, as explained in the guide. Each attempt presents a different selection of questions in a different order. You need at least 16 correct answers to pass. Recommended time: 20 minutes.</p>
+  </header>
+  <div class="mod">
+   <div class="body">
+    <details class="more" id="pracd"><summary>Practice first: 27 questions with explanations, which don't matter</summary><div id="prac"></div></details>
+    <div id="tq"></div>
+   </div>
+   <aside class="side">
+    <div class="panel" id="tpanel">
+     <h3>Result</h3>
+     <div id="tres"></div>
+     <p class="prog" id="tcount">0 out of 20 responses</p>
+     <div class="meter"><i id="tbar"></i></div>
+     <p class="prog" id="tmsg" aria-live="polite"></p>
+     <div class="mt10 row"><button class="btn pri" type="button" id="tsub">Check answers</button><button class="btn" type="button" id="treset">Retake the test</button></div>
+    </div>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<!-- ============ DIPLOMA ============ -->
+<section class="view" data-v="diploma" hidden>
+ <div class="wrap">
+  <header class="mh">
+   <h2>Certificate of completion</h2>
+   <p class="res">The certificate is issued in the name you provided during enrollment after you pass the final test with at least 16 correct answers out of 20. You can save it as a landscape A4 PDF. Until you pass, you will see a preview.</p>
+  </header>
+  <div class="mod">
+   <div class="mwn body">
+    <div class="dipwrap">
+     <div class="dip" id="dipcard">
+      <div class="dl"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="dr">
+       <p class="d1"><span class="dk-dip">Course diploma</span><span class="dk-cert">Certificate of completion</span></p>
+       <p class="d2">Granted</p>
+       <p class="dn" id="dName">Full name</p>
+       <p class="d2"><span class="dk-dip">for completing the course</span><span class="dk-cert">for the course</span></p>
+       <p class="dc">The Claude AI Handbook</p>
+       <p class="d3">7 modules · 7 practical outcomes<span id="dHrs"></span></p>
+       <p class="d4"><b>Skills covered:</b> how AI models and agencies work, configuration of an AI business agent, prompting, memory, skills, Gmail / Calendar / Drive integrations, repetitive task automation, responsible use of AI</p>
+       <div class="dfoot">
+        <span>Final test score: <b id="dScore">__</b> / <span id="dScale">20</span><span class="dk-dip dk-tr"> · Final project: <b id="dProj">__</b> / 10</span><span class="dk-cert"> · Self-assessed; not reviewed by a trainer</span></span>
+        <span>Date: <b id="dDate"></b><span class="dk-dip"> · diploma No: <b id="dNo"></b></span></span>
+        <span class="dk-dip dk-tr">Trainer: <b id="dTr"></b> Signature: <i class="sig"></i></span>
+        <span>Issued by Dan Enache · claude.danenachesoft.space</span>
+        <span class="dk-cert">Progress and checklists were checked by the learner in the course application.</span>
+       </div>
+      </div>
+      <div class="wm" id="dWm">Preview</div>
+     </div>
+    </div>
+   </div>
+   <aside class="side">
+    <div class="panel dk-tr">
+     <h3>Choose a certificate type</h3>
+     <div class="chips" id="dkind"></div>
+     <p class="prog mt10" id="dkindt"></p>
+    </div>
+    <div class="panel">
+     <h3>Certificate details</h3>
+     <div class="gg">
+      <div class="fld"><label for="dn">Full name</label><input type="text" id="dn" data-b="dip.name" autocomplete="name"><p class="prog" id="dnnote" hidden>Name from your enrollment. If it is incorrect, email us at <a href="mailto:moldovanlux@gmail.com">moldovanlux@gmail.com</a>.</p></div>
+      <div class="fld dk-dip dk-tr"><label for="dt">Trainer</label><input type="text" id="dt" data-b="dip.trainer"></div>
+      <div class="fld dk-tr"><label for="dd">Date</label><input type="text" id="dd" data-b="dip.date" placeholder="dd.mm.yyyy"></div>
+      <div class="fld"><label for="dh">Duration of the course (hours)</label><input type="text" id="dh" data-b="dip.hours" inputmode="numeric" placeholder="ex: 8"></div>
+      <div class="fld dk-dip dk-tr"><label for="dno">Certificate number (assigned by the trainer)</label><input type="text" id="dno" data-b="dip.no"></div>
+     </div>
+    </div>
+    <div class="panel">
+     <h3>Conditions</h3>
+     <ul class="req" id="dreq"></ul>
+     <p class="prog">The certificate is issued in the name you provided during enrollment after you pass the final test. You can retake the test as often as you like. The certificate shows the date you passed.</p>
+     <div class="dk-dip dk-tr">
+     <p class="pt">Final project: trainer grid</p>
+     <p class="prog">The trainer completes it after seeing the portfolio and the agent in work. You need a minimum of 7 out of 10.</p>
+     <div id="rub"></div>
+     <p class="prog" id="rubt"></p>
+     <p class="prog">You complete the checklists. The final test and trainer’s rubric are also required; until then, the diploma remains a preview.</p>
+     </div>
+     <p class="prog dk-cert">The certificate confirms that you completed the course and passed the final test. It is not reviewed by a trainer, as stated on the certificate.</p>
+     <div class="mt10 row"><button class="btn pri" type="button" id="dprint" hidden>Save as PDF</button></div>
+     <p class="prog" id="dpnote" hidden>In Claude's preview, printing is blocked. Open the app on your website and click Save as PDF.</p>
+    </div>
+    <div class="panel">
+     <h3>Portfolio</h3>
+     <p>A ZIP file containing what you created: the Business Manual, project instructions, your skills, test cases and notes, activity log, tasks and test score. Keep it as a record of your work or share it with others.</p>
+     <button class="btn pri" type="button" id="pfzip">Download portfolio (ZIP)</button>
+     <p class="prog" id="pfnote" hidden>In the preview of Claude, the downloads are blocked. Open the course on the site to download the portfolio.</p>
+    </div>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<!-- ============ ÎNSCRIERE ============ -->
+<section class="view" data-v="inscriere" hidden><div id="native-enroll"></div></section>
+<section class="view" data-v="manual" hidden><div id="native-book"></div></section>
+<!-- ============ GLOSAR ============ -->
+<section class="view" data-v="glosar" hidden>
+ <div class="wrap">
+  <header class="mh">
+   <h2>Glossary</h2>
+   <p class="res">The terms in the course and the labels in Claude's interface, which is in English. Search by term or explanation.</p>
+  </header>
+  <div class="tools">
+   <input type="search" id="gq" placeholder="Search: context, Always ask, MCP..." aria-label="Search the glossary">
+   <span class="muted" id="gn"></span>
+  </div>
+  <dl class="gl" id="gl"></dl>
+ </div>
+</section>
+
+<section class="view" data-v="ajutor" hidden>
+ <div class="wrap">
+  <header class="mh">
+   <h2>Help</h2>
+   <p class="res">Short answers to the questions that occur most often: where you start, how you use the app, where progress, payment and diploma stand. Just press a question to see the answer. Can't you find what you're looking for? Email us at <a href="mailto:moldovanlux@gmail.com">moldovanlux@gmail.com</a>.</p>
+  </header>
+  <nav class="row" aria-label="Capitol of video presentation">
+   <a class="btn" data-video-chapter="3" href="media/prezentare-aplicatie.mp4?v=05506cfcd27d#t=113.339">Enrollment and access · 1:53</a>
+   <a class="btn" data-video-chapter="7" href="media/prezentare-aplicatie.mp4?v=05506cfcd27d#t=318.899">Progress and switching devices · 5:18</a>
+  </nav>
+  <div class="tools">
+   <input type="search" id="ajq" placeholder="Search: progress, payment, certificate, phone…" aria-label="Search for help">
+   <span class="muted" id="ajn">26 questions</span>
+  </div>
+  <div class="aj" id="aj">
+   <div class="ajg">
+    <h3>First steps</h3>
+    <details class="more"><summary>Where do I start?</summary><p>From page <a href="#start">Start here</a>: You take the four steps of the first 10 minutes with Claude and you pick your rhythm. Then you read <a href="#ghid">Beginner’s Guide</a>, which explains how AI and agents work, and move on to Module 1.</p><p>The “Resume” link returns you to the last lesson or section you read. The next-step link suggests where to continue in the course.</p></details>
+    <details class="more"><summary>Do I need prior experience?</summary><p>No. The course is for beginners: you copy prepared texts, you paste them into Claude and you tick what you did. Everything technical is explained by examples of everyday life.</p></details>
+    <details class="more"><summary>What kind of Claude account do I need?</summary><p>A Claude account. The course can be completed on any plan, including the free one. On the home page, choose <button class="lnk" type="button" data-goto="start|#plantool">Which Claude plan do you use?</button> The course will show you the steps for your plan.</p></details>
+    <details class="more"><summary>How long does the course take?</summary><p>About six hours of work across eight sessions: the guide and seven modules. One module a day is a good pace. On the home page, use <button class="lnk" type="button" data-goto="start|#caltool">Work plan</button> and add your sessions to the calendar with a reminder before each one.</p></details>
+   </div>
+   <div class="ajg">
+    <h3>How to use the app</h3>
+    <details class="more"><summary>How do I work through the course?</summary><p><button class="lnk" type="button" id="vidb" aria-haspopup="dialog" aria-controls="viddlg">See detailed demonstrations of lessons and workshops</button> for examples of work in modules.</p></details>
+    <details class="more"><summary>How is a module organized?</summary><p>Each module has the same sections: <b>At a glance</b> (what you will learn and what you need), <b>How it works</b>, <b>Step by step</b> (actions in order), <b>Full lesson</b> (explanations, examples and tools), a module checklist and a <b>Quick check</b> at the end.</p></details>
+    <details class="more"><summary>What do “Steps only” and “Full module” mean?</summary><p>Choose what you want to see at the top of a module. “Full module” shows the complete lesson; “Steps only” hides the longer explanations and shows just the actions. You can switch at any time, and the app remembers your choice.</p></details>
+    <details class="more"><summary>How do I copy the texts for Claude?</summary><p>Click “Copy” next to a prompt, then paste it into Claude’s message box with Ctrl+V (Cmd+V on Mac). On a phone, tap and hold, then choose “Paste”. Replace the marked text with your own details and send it.</p><p>If the button doesn't work, select the text with the mouse and copy it with Ctrl + C.</p></details>
+    <details class="more"><summary>What does “map: area 2” mean?</summary><p>Claude’s buttons are labeled in English. A “map: area …” link opens a diagram of the Claude interface and highlights the relevant area. The layout may vary slightly as Claude changes, so look for the control by name.</p></details>
+    <details class="more"><summary>What are the highlighted words?</summary><p>They are unfamiliar terms. Click one to see its definition without leaving the lesson. You can also search for all terms in the <a href="#glosar">Glossary</a>.</p></details>
+    <details class="more"><summary>When is a module complete?</summary><p>After completing a step, check “I’ve done this step”. The module checklist (on the right, or in the bottom bar on a phone) updates automatically. A module is complete when every item is checked. The blue bar at the top shows your overall course progress.</p></details>
+    <details class="more"><summary>Can I use the course on my phone?</summary><p>Yes. On a phone, the app uses a single-column layout and the module checklist appears in the bottom bar. A computer is more convenient for steps that involve Claude and copying prompts, but you can read the course and update checklists on any device.</p></details>
+   </div>
+   <div class="ajg">
+    <h3>Your progress</h3>
+    <details class="more"><summary>Where is my progress saved?</summary><p>Your progress is saved automatically in the browser on the device you are using. You do not need an account, and progress is not sent to a server.</p><p>If you clear your browser data or use a private window, your progress may be lost. Save it to a file first using the button at the bottom of the page.</p></details>
+    <details class="more"><summary>How can I continue on another computer or phone?</summary><p>At the bottom of the page, choose “Continue on another device” to create a link, then send it to yourself (for example, by email). Open the link on the other device and choose “Load progress”. You must also verify your enrollment there to unlock the full course. Alternatively, save your progress to a file and load that file on the other device.</p><p>The link and file contain your notes and progress from both parts of the app. Enrollment must be verified separately on each device. Keep the link or file private.</p></details>
+    <details class="more"><summary>How do I start over?</summary><p>At the bottom of the page, choose “Reset progress” and confirm by pressing it a second time. This deletes your checklists, answers and notes, but keeps your enrollment. Save your progress to a file first if you may want to restore it.</p></details>
+   </div>
+   <div class="ajg">
+    <h3>Registration and payment</h3>
+    <details class="more"><summary>What's free and what's paid for?</summary><p>Free: the home page, beginner’s guide, catalog of 48 skills, glossary, help and overview video. You can read modules M1–M7, but checklists, copy buttons, tools and knowledge checks are available after enrollment.</p><p>Enrollment costs a <b>one-time payment of €5</b>, with no subscription, and it opens the whole course: modules, final test and diploma.</p></details>
+    <details class="more"><summary>Can I preview the modules before paying?</summary><p>Yes. You can read the lessons in preview before enrolling, but the checkboxes, copy buttons, tools and knowledge checks are locked. Each module has an “Enroll” button.</p></details>
+    <details class="more"><summary>How do I pay?</summary><p>On any module (M1–M7), the final test or the certificate page, choose “Enroll”. On the <a href="#inscriere">enrollment page</a>, enter your name as you want it to appear on the certificate and your email, then choose “Pay €5”.</p><p>Payment is handled on Stripe’s secure checkout page by card, PayPal or another available method. We do not see your payment details. After paying, you return to the course with full access.</p></details>
+    <details class="more"><summary>I paid, but the course is still locked.</summary><p>Open the <a href="#inscriere">enrollment page</a> and choose “Already purchased?”. Enter the email used for payment and the number or address from your Stripe receipt, then choose “Restore access”. If you just paid, wait a minute and try again.</p><p>If it still does not work, email us at <a href="mailto:moldovanlux@gmail.com">moldovanlux@gmail.com</a> and tell us the email used to pay.</p></details>
+    <details class="more"><summary>I enrolled on another device. How do I unlock the course here?</summary><p>Open the enrollment page and choose “Already purchased?”. Enter the payment email and the number or address from your Stripe receipt. Transfer your notes and checklists using a progress link or file.</p></details>
+    <details class="more"><summary>I canceled the payment. Was I charged?</summary><p>No. If you close the Stripe page or return without paying, you are not charged and your course access stays unchanged.</p></details>
+   </div>
+   <div class="ajg">
+    <h3>Test and diploma</h3>
+    <details class="more"><summary>What is the final test like?</summary><p>The test has 20 questions, each with one correct answer; the first three are from the guide. You need at least 16 correct answers to pass. Each attempt presents a different selection of questions in a different order. You can practice first with 27 questions and explanations. The test and certificate are available after <a href="#inscriere">registration</a> (5 €).</p><p>After submitting, each incorrect answer links to the section you should review.</p></details>
+    <details class="more"><summary>What do I receive at the end?</summary><p>You receive a certificate in the name you provided during enrollment after passing the final test with at least 16 correct answers out of 20. It shows your score and the date you passed. You can save it as a landscape A4 PDF; before passing, you will see a preview.</p></details>
+   </div>
+   <div class="ajg">
+    <h3>Common problems</h3>
+    <details class="more"><summary>Claude’s buttons look different from the ones in the course.</summary><p>Claude’s interface changes often. Look for the control by its English name, use the interface map, or ask Claude where to find it. The “Stuck?” section in each module offers more troubleshooting tips.</p></details>
+    <details class="more"><summary>Files (ZIP, calendar or PDF) will not download.</summary><p>Check your Downloads folder and see whether your browser is waiting for permission to download the file. On a phone, some files open directly in the appropriate app. If the problem persists, try an up-to-date version of Chrome, Edge, Firefox or Safari.</p></details>
+    <details class="more"><summary>Page looks weird or not responding.</summary><p>Reload the page; your progress is saved automatically. If the problem persists, update your browser or try another one.</p></details>
+   </div>
+   <div class="ajg">
+    <h3>Contact</h3>
+    <details class="more"><summary>How do I contact you?</summary><p>Email us at <a href="mailto:moldovanlux@gmail.com">moldovanlux@gmail.com</a>. Tell us briefly what you've tried and what you see on the screen; a screenshot helps. If it's about payment, add the email used for payment.</p></details>
+   </div>
+  </div>
+  <p class="muted" id="ajnone" hidden>No results found. Try a simpler search term, check the <a href="#glosar">Glossary</a> or write us to <a href="mailto:moldovanlux@gmail.com">moldovanlux@gmail.com</a>.</p>
+ </div>
+</section>
+</main>
+
+<div class="mbar" id="mbar" hidden><button type="button" id="mbarbtn" aria-controls="msheet" aria-expanded="false"><b id="mbart">Checklist</b><span class="meter"><i id="mbari"></i></span><span id="mbarn"></span></button></div>
+<div class="sheet" id="msheet" hidden><div class="sheet-bg" id="mshbg"></div><div class="sheet-in" role="dialog" aria-labelledby="msht"><div class="sheet-h"><h3 id="msht">Checklist</h3><button class="btn" type="button" id="mshx">Close</button></div><ul class="chk" id="mshl"></ul></div></div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+<dialog class="dlg vdlg" id="tutorial-claude" aria-labelledby="titlu-tutorial">
+ <div class="dlgh">
+  <h3 id="titlu-tutorial">How to use the Claude AI Handbook <small>7:07 · English audio and captions</small></h3>
+  <form method="dialog"><button class="btn" autofocus>Close</button></form>
+ </div>
+ <div class="vbox">
+  <video controls playsinline preload="none" data-poster="media/prezentare-aplicatie.jpg?v=353df4b82dc4" aria-labelledby="titlu-tutorial">
+   <track default kind="captions" srclang="en" label="English" src="media/prezentare-aplicatie.vtt?v=3962b81124">
+  </video>
+ </div>
+ <p class="vcht">Chapters</p>
+ <div class="vch">
+  <button type="button" data-start="0.000"><b>0:00</b> Home</button>
+  <button type="button" data-start="39.960"><b>0:39</b> Getting started and calendar</button>
+  <button type="button" data-start="89.152"><b>1:29</b> Beginner’s guide</button>
+  <button type="button" data-start="113.339"><b>1:53</b> Enrollment and access</button>
+  <button type="button" data-start="157.914"><b>2:37</b> How to use a module</button>
+  <button type="button" data-start="183.881"><b>3:03</b> The seven modules</button>
+  <button type="button" data-start="280.298"><b>4:40</b> Handbook, catalog and help</button>
+  <button type="button" data-start="318.899"><b>5:18</b> Progress and switching devices</button>
+  <button type="button" data-start="358.731"><b>5:58</b> Practice and final test</button>
+  <button type="button" data-start="398.377"><b>6:38</b> Certificate and portfolio</button>
+ </div>
+ <p><a href="media/prezentare-aplicatie.mp4?v=05506cfcd27d" download>Download video presentation (MP4)</a></p>
+</dialog>
+<dialog class="dlg vdlg" id="viddlg" aria-labelledby="vidh"><div class="dlgh"><h3 id="vidh">Lessons and workshops in the application <small>8:25 · English audio and captions</small></h3><button class="btn" type="button" id="vidx">Close</button></div><div class="vbox"><video id="vidv" controls playsinline preload="none" data-src="media/tur-claude.mp4?editie=2" data-poster="/media/coperta.jpg"><track default kind="captions" srclang="en" label="English" src="media/subtitrari.vtt?editie=2">Your browser can't play the video.</video></div><div class="video-tools"><p class="vcht">Chapters</p><button class="btn" type="button" id="vidcc" aria-pressed="true" aria-controls="vidv">Subtitles in English</button></div><div class="vch" id="vidch"><button type="button" data-vt="0.0"><b>0:00</b> Guidance in progress</button><button type="button" data-vt="36.507"><b>0:36</b> M1 · From notes to an invitation</button><button type="button" data-vt="93.418"><b>1:33</b> M1 · Construction of instruction</button><button type="button" data-vt="132.773"><b>2:12</b> M2 · Document selection</button><button type="button" data-vt="168.719"><b>2:48</b> M3 · Building a prototype</button><button type="button" data-vt="205.097"><b>3:25</b> M4 · Verification of a response in sources</button><button type="button" data-vt="244.533"><b>4:04</b> M5 · Delegation of research</button><button type="button" data-vt="281.039"><b>4:41</b> M6 · Resumption and stopping of an agent</button><button type="button" data-vt="322.867"><b>5:22</b> M7 · Calculation of time savings</button><button type="button" data-vt="364.74"><b>6:04</b> How to find a passage in the manual</button><button type="button" data-vt="383.242"><b>6:23</b> Saving and transferring progress</button><button type="button" data-vt="421.873"><b>7:01</b> Registration and recovery of access</button><button type="button" data-vt="453.04"><b>7:33</b> Exercise and final test</button><button type="button" data-vt="487.047"><b>8:07</b> Certificate and portfolio</button></div></dialog>
+<dialog class="dlg" id="mapdlg" aria-labelledby="mapdh"><div class="dlgh"><h3 id="mapdh">A guide to the Claude interface</h3><button class="btn" type="button" id="mapx">Close</button></div><div id="mapdb"></div></dialog>
+
+<footer class="wrap foot" id="progres">
+ <div class="fcol">
+  <p>Interactive course after the Claude AI Handbook by Dan Enache. Progress is saved in this browser. To continue on another device, send your link to the sequel or save progress in a file and load it there.</p>
+  <p id="progres-vechi" hidden>You worked on the old address? <a href="https://danenachesoft.space/claude/?transfer=1&amp;instrument=progres#start">Open up the progress there</a>Save it in the file and load it here.</p>
+  <p id="revino-dupa-transfer" hidden>After you save the file, <a href="https://claude.danenachesoft.space/?instrument=progres#start">Come back to the new address to load it</a>.</p>
+  <p class="prog" id="pmsg" aria-live="polite"></p>
+ </div>
+ <div class="row">
+  <button class="btn" type="button" id="plink">Follow - on link</button>
+  <button class="btn" type="button" id="pexp">Save progress in file</button>
+  <button class="btn" type="button" id="pimpb">Import progress</button>
+  <input type="file" id="pimp" accept=".json,application/json" hidden>
+  <button class="btn" type="button" id="reset">Reset progress</button>
+ </div>
+ <p class="copy">Copyright © 2026 danenachesoft</p>
+</footer>
+
+<script src="/acces-curs.js"></script>
+<script src="manual.js"></script>
+<script src="curs.js"></script>
+<script src="/prezentare.js?v=capitole-2"></script>
+</body>
+</html>
