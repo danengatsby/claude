@@ -1,0 +1,15 @@
+{
+  "name": "manual-claude-course",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:handbook": "node tools/split-handbook.mjs",
+    "check:parity": "node tools/check-parity.mjs",
+    "check:backend": "node --test tools/backend.test.mjs",
+    "check:flows": "node tools/check-flows.mjs",
+    "test": "npm run check:parity && npm run check:backend && npm run check:flows"
+  },
+  "devDependencies": {
+    "playwright": "^1.62.1"
+  }
+}

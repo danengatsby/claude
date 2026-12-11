@@ -103,56 +103,15 @@ const lectii = [
 ];
 
 const manual = [{"title":"Coperta și pagina de titlu","page":1},{"title":"Prefață la ediția academică extinsă","page":2},{"title":"Cuprinsul ediției","page":5},{"title":"Introducere în utilizarea informată a lui Claude","page":8},{"title":"Fundamentele modelelor de limbaj și ale inteligenței delegate","page":9},{"title":"Cartea întâi Familiarizarea cu Claude și utilizarea critică","page":13},{"title":"Capitolul 1 Crearea contului","page":14},{"title":"Capitolul 2 Înțelegerea interfeței","page":15},{"title":"Capitolul 3 Prima conversație","page":16},{"title":"Capitolul 4 Atașarea fișierelor","page":18},{"title":"Capitolul 5 Artefacte create cu Claude","page":19},{"title":"Capitolul 6 Căutarea pe web","page":20},{"title":"Capitolul 7 Memoria și informațiile reținute de Claude","page":21},{"title":"Capitolul 8 Proiectele ca spațiu de lucru organizat","page":22},{"title":"Capitolul 9 Abonamente și prețuri","page":23},{"title":"Capitolul 10 Formularea instrucțiunilor și a întrebărilor","page":24},{"title":"Capitolul 11 Proiect final Crearea asistentului personal cu IA","page":26},{"title":"Capitol avansat despre epistemologie și ingineria contextului","page":27},{"title":"Cartea a doua Cowork și automatizarea muncii intelectuale","page":32},{"title":"Capitolul 1 Capacitățile și domeniul de utilizare Cowork","page":32},{"title":"Capitolul 2 Instalarea Claude Desktop","page":33},{"title":"Capitolul 3 Interfața Cowork","page":34},{"title":"Capitolul 4 Alegerea unui dosar de lucru","page":34},{"title":"Capitolul 5 Lucrul cu fișiere locale","page":35},{"title":"Capitolul 6 Sarcini în mai multe etape","page":37},{"title":"Capitolul 7 Crearea documentelor profesionale","page":38},{"title":"Capitolul 8 Căutarea pe web din Cowork","page":40},{"title":"Capitolul 9 Utilizarea calculatorului","page":40},{"title":"Capitolul 10 Sarcini programate","page":42},{"title":"Capitolul 11 Instrucțiuni globale și la nivel de dosar","page":44},{"title":"Capitolul 12 Conectori MCP","page":45},{"title":"Capitolul 13 Proiect final Automatizarea unei sarcini săptămânale","page":47},{"title":"Capitol avansat despre automatizare ca proces controlat","page":48},{"title":"Cartea a treia Competențe reutilizabile extensii și delegare","page":53},{"title":"Capitolul 1 Ce sunt competențele reutilizabile","page":54},{"title":"Capitolul 2 Competențe preinstalate","page":55},{"title":"Capitolul 3 Instalarea unei competențe","page":56},{"title":"Capitolul 4 Crearea de la zero a unei competențe personalizate","page":57},{"title":"Capitolul 5 Ce sunt extensiile","page":58},{"title":"Capitolul 6 Extensii în acțiune Exemple practice","page":60},{"title":"Capitolul 7 Comenzi cu bară oblică","page":61},{"title":"Capitolul 8 Conectori și MCP la nivel avansat","page":62},{"title":"Capitolul 9 Subagenți și delegarea sarcinilor complexe","page":64},{"title":"Capitolul 10 Proiect final Prima competență personalizată","page":65},{"title":"Capitol avansat despre modularitate și guvernanța extensiilor","page":67},{"title":"Cartea a patra Dezvoltarea software asistată de IA","page":72},{"title":"Capitolul 1 Construirea în Cowork fără terminal","page":73},{"title":"Capitolul 2 Prima pagină web","page":73},{"title":"Capitolul 3 Arta iterației","page":74},{"title":"Capitolul 4 Proiect Crearea site-ului afacerii","page":76},{"title":"Capitolul 5 Când se folosește Claude Code","page":78},{"title":"Capitolul 6 Instalarea Claude Code","page":79},{"title":"Capitolul 7 Interfața terminalului","page":80},{"title":"Capitolul 8 Crearea unei aplicații web","page":81},{"title":"Capitolul 9 Automatizări și scripturi","page":83},{"title":"Capitolul 10 Lucrul cu un cod existent","page":84},{"title":"Capitolul 11 Memoria proiectului în CLAUDE.md","page":85},{"title":"Capitolul 12 Subagenți și echipe de agenți","page":86},{"title":"Capitol avansat despre ingineria software cu sisteme generative","page":88},{"title":"Cartea a cincea Servicii productivitate și valoare economică","page":93},{"title":"Capitolul 1 Domenii de oportunitate","page":93},{"title":"Capitolul 2 Activitatea independentă cu Claude","page":95},{"title":"Capitolul 3 Afaceri bazate pe crearea de conținut","page":97},{"title":"Capitolul 4 Produse digitale","page":98},{"title":"Capitolul 5 Automatizarea ca serviciu","page":99},{"title":"Capitolul 6 Consultanță în domeniul IA","page":100},{"title":"Capitolul 7 Integrarea serviciilor într-o afacere bazată pe IA","page":102},{"title":"Capitolul 8 Proiect final Lansarea primului serviciu asistat de IA","page":103},{"title":"Capitol avansat despre productivitate și valoare economică","page":105},{"title":"Cartea a șasea Proiectarea și evaluarea agenților","page":110},{"title":"Capitolul 1 Anatomia unui agent","page":111},{"title":"Capitolul 2 Bucla de raționament","page":112},{"title":"Capitolul 3 Instrumente pentru acțiunea agentului","page":114},{"title":"Capitolul 4 Arhitecturi ale memoriei","page":116},{"title":"Capitolul 5 Obiective și limite de siguranță","page":117},{"title":"Capitolul 6 Siguranță fiabilitate și testare","page":119},{"title":"Capitolul 7 Evaluarea agentului","page":121},{"title":"Capitolul 8 Sisteme cu mai mulți agenți","page":122},{"title":"Capitolul 9 De la prototip la producție","page":124},{"title":"Capitolul 10 Proiect final Proiectarea și rularea primului agent","page":125},{"title":"Capitol avansat despre evaluarea agenților și funcționarea fiabilă","page":127},{"title":"Studii avansate de filosofie și inginerie a IA","page":133},{"title":"Studiul 1 Sens înțelegere și încredere justificată","page":133},{"title":"Studiul 2 Obiectivele învățării și limitele alinierii","page":135},{"title":"Studiul 3 Regăsirea proveniența și întreținerea cunoștințelor","page":137},{"title":"Studiul 4 Agenții fiabili ca sisteme software cu stare","page":139},{"title":"Studiul 5 Evaluare incertitudine și raționament experimental","page":141},{"title":"Studiul 6 Responsabilitate expertiză și putere instituțională","page":144},{"title":"Studiul 7 Un proiect academic final reproductibil","page":146},{"title":"Anexa A Accesul la API și estimarea costurilor","page":148},{"title":"Anexa B O bibliotecă inițială de instrucțiuni","page":150},{"title":"Anexa C Ghid de depanare pentru începători","page":152},{"title":"Anexa D Glosar de termeni","page":153},{"title":"Anexa E Ecosistemul Claude în octombrie 2026","page":155},{"title":"Anexa F Fișă de evaluare reproductibilă","page":156},{"title":"Anexa G Bibliotecă avansată de instrucțiuni și specificații","page":157},{"title":"Anexa H Glosar tehnic extins","page":158},{"title":"Eseu final despre judecata umană după automatizare","page":159},{"title":"Bibliografie și lecturi suplimentare","page":161},{"title":"Despre autor","page":164},{"title":"Coperta a patra","page":166}];
-let bookRequest;
-
-function loadBook() {
-  if (!bookRequest) {
-    bookRequest = fetch('continut-manual.json?v=1').then(async response => {
-      if (!response.ok) throw new Error('manual');
-      const blocks = await response.json();
-      if (blocks.length !== manual.length) throw new Error('cuprins');
-      manual.forEach((chapter, i) => { chapter.blocks = blocks[i]; });
-    }).catch(error => { bookRequest = null; throw error; });
-  }
-  return bookRequest;
+let handbookRuntimeRequest;
+function getHandbookRuntime() {
+  if (!handbookRuntimeRequest) handbookRuntimeRequest = import('/course-content-loader.js').then(({createHandbookRuntime}) => createHandbookRuntime(manual));
+  return handbookRuntimeRequest;
 }
-
-function readWhenReady(container, render) {
-  if (manual[0].blocks) { render(); return; }
-  const status = document.createElement('p');
-  status.setAttribute('role', 'status');
-  status.textContent = 'Se încarcă manualul…';
-  container.replaceChildren(status);
-  loadBook().then(() => {
-    if (status.isConnected) { status.remove(); render(); }
-  }).catch(() => {
-    if (!status.isConnected) return;
-    status.textContent = 'Manualul nu s-a putut încărca. ';
-    const retry = document.createElement('button');
-    retry.type = 'button';
-    retry.className = 'btn';
-    retry.textContent = 'Încearcă din nou';
-    retry.onclick = () => readWhenReady(container, render);
-    status.append(retry);
+function readHandbookWhenReady(container, index, render) {
+  getHandbookRuntime().then(runtime => runtime.readWhenReady(container, index, () => render(runtime))).catch(() => {
+    container.textContent = document.documentElement.lang === 'en' ? 'The handbook could not be loaded. Reload the page and try again.' : 'Manualul nu s-a putut încărca. Reîncarcă pagina și încearcă din nou.';
   });
-}
-
-function bookBlocks(container, chapter, blocks) {
-  const frag = document.createDocumentFragment();
-  for (const [kind, value] of blocks) {
-    if (kind === "image") {
-      const image = document.createElement("img");
-      image.src = value;
-      image.alt = chapter.title.startsWith("Coperta") ? chapter.title : "Ilustrație din „" + chapter.title + "”";
-      image.loading = "lazy";
-      frag.append(image);
-    } else {
-      const node = document.createElement(kind === "p" ? "p" : "h3");
-      node.textContent = value;
-      frag.append(node);
-    }
-  }
-  container.append(frag);
 }
 function bookTitle(index) {
   const c = manual[index];
